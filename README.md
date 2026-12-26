@@ -50,6 +50,12 @@ All files are under **[Releases](../../releases)**. A Mac needs macOS 14 or late
 
 **On a Mac**, open the disk image and drag Boekblok to the folder Applications. The files for the Mac are signed, and Apple has checked them for malicious software. **On Windows**, run the installer; it needs no administrator.
 
+With [Homebrew](https://brew.sh/) on a Mac:
+
+```sh
+brew install --cask cyberdeliaAI/apps/boekblok
+```
+
 > [!NOTE]
 > **Windows warns you.** Our installer has no certificate, so Windows does not know who made it. Choose **More info**, and then **Run anyway**. Do this only with a file from this page. On some computers with Windows 11, *Smart App Control* is on. It can refuse every program that it does not know, and then Boekblok cannot be installed there.
 
