@@ -48,13 +48,10 @@ What a program cannot promise: a shop always decides for itself, and only you se
 
 All files are under **[Releases](../../releases)**. A Mac needs macOS 14 or later. If you do not know which Mac you have, choose *About This Mac* in the Apple menu.
 
-**On a Mac**, open the disk image and drag Boekblok to the folder Applications. **On Windows**, run the installer; it needs no administrator.
+**On a Mac**, open the disk image and drag Boekblok to the folder Applications. The files for the Mac are signed, and Apple has checked them for malicious software. **On Windows**, run the installer; it needs no administrator.
 
 > [!NOTE]
 > **Windows warns you.** Our installer has no certificate, so Windows does not know who made it. Choose **More info**, and then **Run anyway**. Do this only with a file from this page. On some computers with Windows 11, *Smart App Control* is on. It can refuse every program that it does not know, and then Boekblok cannot be installed there.
-
-> [!IMPORTANT]
-> **For a Mac, a file with `not-signed` in its name is a trial version**, for people who got it from us. Your Mac stops it the first time. You can then allow it under *System Settings › Privacy & Security*, with **Open Anyway**.
 
 ## Three rooms, one book
 
