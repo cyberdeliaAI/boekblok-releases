@@ -31,7 +31,7 @@ Alle bestanden staan onder **[Releases](../../releases)**. Een Mac heeft macOS 1
 
 Links je tekst, rechts de pagina van het e-book. Noten, tabellen, brieven, gedichten en afbeeldingen, als je wilt alleen met het toetsenbord. Verander je het bestand in een ander programma, dan komt dat er vanzelf bij.
 
-<img src="images/write.jpg" alt="De kamer Schrijven: de lijst met hoofdstukken, de tekst van een hoofdstuk, en ernaast dezelfde tekst als pagina van het e-book.">
+<img src="images/write.png" alt="De kamer Schrijven: de lijst met hoofdstukken, de tekst van een hoofdstuk, en ernaast dezelfde tekst als pagina van het e-book.">
 
 ### Vormgeven
 
@@ -39,13 +39,13 @@ Zes thema’s met eigen hoofdstukopeningen, ornamenten en typografie. Kies er ee
 
 <img src="images/themes.png" alt="Dezelfde eerste pagina van een hoofdstuk in vijf thema’s: Harbour, Ribbon, Undertow, Daylight en Workbench.">
 
-<img src="images/design.jpg" alt="De kamer Vormgeven: manieren om de titel van een hoofdstuk te zetten, elk getekend met de tekst van het boek, en een pagina van het e-book.">
+<img src="images/design.png" alt="De kamer Vormgeven: manieren om de titel van een hoofdstuk te zetten, elk getekend met de tekst van het boek, en een pagina van het e-book.">
 
 ### Uitgeven
 
 Boekblok gaat door het boek zoals een lezer en een winkel dat zouden doen, zegt waar zij over struikelen en brengt je naar de plek. Daarna maakt het in één keer een editie voor elke winkel. Elk bestand wordt woord voor woord met je boek vergeleken en gaat door EPUBCheck, de controle die winkels zelf gebruiken.
 
-<img src="images/publish.jpg" width="680" alt="Het blad na een export: twee e-books, elk met de regels EPUBCheck: geen fouten, en Tekst compleet.">
+<img src="images/publish.png" width="680" alt="Het blad na een export: twee e-books, elk met de regels EPUBCheck: geen fouten, en Tekst compleet.">
 
 ## De handleiding
 
