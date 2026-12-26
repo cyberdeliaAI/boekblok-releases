@@ -3,12 +3,40 @@
 <p align="center">
 <b><a href="../../releases">Downloaden</a></b> &nbsp;·&nbsp;
 <b><a href="manual/README.md">Handleiding (Engels)</a></b> &nbsp;·&nbsp;
+<b><a href="#vier-keer-gecontroleerd">Zo wordt je boek gecontroleerd</a></b> &nbsp;·&nbsp;
 <a href="README.md">English</a>
 </p>
 
 Sleep een Word- of Markdown-bestand naar het venster. Boekblok vindt de hoofdstukken, maakt er een mooi boek van, controleert het en geeft je de EPUB-bestanden die je naar een winkel uploadt.
 
 Je eigen woorden blijven staan. Boekblok verandert er geen een zonder het je eerst te laten zien, en wat niet uit Word meekon, staat in een lijst.
+
+## Vier keer gecontroleerd
+
+Aan een mooi e-book dat een winkel terugstuurt heeft niemand iets. Daarom controleert Boekblok je boek terwijl je werkt, en elk bestand nog eens voor je het krijgt.
+
+<img src="images/checks-nl.png" alt="Vier controles. 1: je tekst, meer dan 40 controles. 2: de winkels, meer dan 25 eisen. 3: elk woord vergeleken met je boek. 4: EPUBCheck, geen fouten, of het bestand wordt niet bewaard.">
+
+1. **Je tekst, terwijl je schrijft.** Een afbeelding die weg is, een noot zonder teken in de tekst, een kop die een niveau overslaat, een getypt hoofdstuknummer te veel, aanhalingstekens die niet kloppen, een ISBN met een verkeerd cijfer. *Toon* brengt je naar de plek, en vaak zet één knop het goed.
+2. **De regels van de winkels.** Het bestand dat klaar is wordt naast de eisen van Amazon, Apple Books, Google Play, Kobo en distributeurs gelegd: de maat van het omslag, van de afbeeldingen en van het bestand, links naar een andere winkel, een prijs in de tekst.
+3. **Elk woord.** Boekblok opent het e-book dat het net maakte en vergelijkt het woord voor woord met je boek. Ontbreekt er iets, dan hoor je dat en krijg je geen bestand.
+4. **EPUBCheck.** De openbare controle waarmee winkels een bestand beoordelen is ingebouwd en draait bij elke export, ook zonder internet. Vindt die een fout, dan wordt het bestand niet bewaard en blijft je laatste goede staan.
+
+Je ziet de uitslag bij elk bestand: **EPUBCheck: geen fouten**, **Tekst compleet**. Alles staat in een verslag dat je kunt bewaren. Voor mensen die een boek beluisteren of met grote letters lezen is er nog een test van de pagina’s, en een beoordeling met vijf vragen die alleen een mens kan beantwoorden.
+
+<details>
+<summary><b>En zo wordt Boekblok zelf getest</b></summary>
+<br>
+
+- Meer dan 3.500 automatische tests, op macOS, Windows en Linux.
+- Onze proefboeken gaan door EPUBCheck in alle acht edities en alle zes thema’s. Die vindt niets.
+- 2.578 pagina’s van 76 e-books zijn met axe-core getest op toegankelijkheid. Die vindt niets. Zo’n programma ziet maar een deel van de problemen, en daarom is er de beoordeling.
+- De app is gestopt, en de schijf was vol, bij elke stap van het bewaren van een boek. Er ging geen bewaarde tekst verloren.
+- De [handleiding](manual/README.md) is zelf een boek van Boekblok: 0 fouten en 0 waarschuwingen.
+
+Wat een programma niet kan beloven: een winkel beslist altijd zelf, en alleen jij ziet of een pagina is zoals je hem wilt. Blader je boek dus een keer door voor je het uploadt.
+
+</details>
 
 ## Downloaden
 
@@ -43,7 +71,7 @@ Zes thema’s met eigen hoofdstukopeningen, ornamenten en typografie. Kies er ee
 
 ### Uitgeven
 
-Boekblok gaat door het boek zoals een lezer en een winkel dat zouden doen, zegt waar zij over struikelen en brengt je naar de plek. Daarna maakt het in één keer een editie voor elke winkel. Elk bestand wordt woord voor woord met je boek vergeleken en gaat door EPUBCheck, de controle die winkels zelf gebruiken.
+Boekblok gaat door het boek zoals een lezer en een winkel dat zouden doen, zegt waar zij over struikelen en brengt je naar de plek. Daarna maakt het in één keer een editie voor elke winkel, en [controleert ze allemaal](#vier-keer-gecontroleerd).
 
 <img src="images/publish.png" width="680" alt="Het blad na een export: twee e-books, elk met de regels EPUBCheck: geen fouten, en Tekst compleet.">
 

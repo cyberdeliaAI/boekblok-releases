@@ -3,12 +3,40 @@
 <p align="center">
 <b><a href="../../releases">Download</a></b> &nbsp;·&nbsp;
 <b><a href="manual/README.md">Read the manual</a></b> &nbsp;·&nbsp;
+<b><a href="#checked-four-times-over">How your book is checked</a></b> &nbsp;·&nbsp;
 <a href="README.nl.md">Nederlands</a>
 </p>
 
 Drop a Word or Markdown file on the window. Boekblok finds the chapters, puts them in a good-looking book, checks it, and gives you the EPUB files that you upload to a shop.
 
 Your words stay yours. Boekblok changes none of them without showing you first, and what it could not bring over from Word, it names.
+
+## Checked, four times over
+
+A beautiful ebook that a shop sends back is no use to anyone. So Boekblok checks your book while you work, and each file once more before you get it.
+
+<img src="images/checks-en.png" alt="Four checks. 1: your text, more than 40 checks. 2: the shops, more than 25 requirements. 3: every word compared with your book. 4: EPUBCheck, no errors, or the file is not saved.">
+
+1. **Your text, while you write.** A picture that is gone, a note without its mark, a heading that skips a level, a typed chapter number too many, quotation marks that do not pair, an ISBN with a wrong digit. *Show* takes you to the place, and often one button puts it right.
+2. **The rules of the shops.** The finished file is held against what Amazon, Apple Books, Google Play, Kobo and distributors ask: the size of the cover, of the pictures and of the file, links to another shop, a price in the text.
+3. **Every word.** Boekblok opens the ebook that it has just made and compares it with your book, word for word. If something is missing, it says so and gives you no file.
+4. **EPUBCheck.** The public checker by which shops judge a file is built in, and runs at every export, also without internet. If it finds an error, the file is not saved, and your last good one stays where it was.
+
+You see the outcome for each file: **EPUBCheck: no errors**, **Text complete**. All of it is in a report that you can keep. For people who listen to a book or read it large there is one more test, of the pages, and a review with five questions that only a person can answer.
+
+<details>
+<summary><b>And how Boekblok itself is tested</b></summary>
+<br>
+
+- More than 3,500 automatic tests, on macOS, Windows and Linux.
+- Our test books go through EPUBCheck in all eight editions and all six themes. It finds nothing.
+- 2,578 pages of 76 ebooks were tested for accessibility with axe-core. It finds nothing. Such a program sees only part of the problems, which is why the review is there.
+- The app was stopped, and the disk was full, at every step of saving a book. No saved text was lost.
+- The [manual](manual/README.md) is a book of Boekblok itself: 0 errors and 0 warnings.
+
+What a program cannot promise: a shop always decides for itself, and only you see whether a page is as you want it. So look through your book once before you upload it.
+
+</details>
 
 ## Download
 
@@ -43,7 +71,7 @@ Six themes with their own chapter openings, ornaments and typography. Choose one
 
 ### Publish
 
-Boekblok goes through the book as a reader and a shop would, says what they would stumble over, and takes you to the place. Then it makes an edition for each shop in one go. Every file is compared with your book word for word, and goes through EPUBCheck, the checker that shops use themselves.
+Boekblok goes through the book as a reader and a shop would, says what they would stumble over, and takes you to the place. Then it makes an edition for each shop in one go, and [checks every one of them](#checked-four-times-over).
 
 <img src="images/publish.png" width="680" alt="The sheet after an export: two ebooks, each with the lines EPUBCheck: no errors, and Text complete.">
 
