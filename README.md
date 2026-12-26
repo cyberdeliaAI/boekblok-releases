@@ -50,8 +50,11 @@ All files are under **[Releases](../../releases)**. A Mac needs macOS 14 or late
 
 **On a Mac**, open the disk image and drag Boekblok to the folder Applications. **On Windows**, run the installer; it needs no administrator.
 
+> [!NOTE]
+> **Windows warns you.** Our installer has no certificate, so Windows does not know who made it. Choose **More info**, and then **Run anyway**. Do this only with a file from this page. On some computers with Windows 11, *Smart App Control* is on. It can refuse every program that it does not know, and then Boekblok cannot be installed there.
+
 > [!IMPORTANT]
-> A file with `not-signed` in its name is a trial version, for people who got it from us. Your computer does not know who made it and stops it the first time. On a Mac you can then allow it under *System Settings › Privacy & Security*, with **Open Anyway**. Do this only with a file from this page.
+> **For a Mac, a file with `not-signed` in its name is a trial version**, for people who got it from us. Your Mac stops it the first time. You can then allow it under *System Settings › Privacy & Security*, with **Open Anyway**.
 
 ## Three rooms, one book
 
