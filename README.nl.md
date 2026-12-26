@@ -51,7 +51,7 @@ Alle bestanden staan onder **[Releases](../../releases)**. Een Mac heeft macOS 1
 **Op een Mac** open je de schijfkopie en sleep je Boekblok naar de map Apps. **Op Windows** start je het installatieprogramma; je hoeft geen beheerder te zijn.
 
 > [!NOTE]
-> **Windows waarschuwt je.** Ons installatieprogramma heeft geen certificaat, dus Windows weet niet wie het maakte. Vraag om meer informatie en kies dan om het toch uit te voeren (in het Engels *More info* en *Run anyway*). Doe dit alleen met een bestand van deze pagina. Op sommige computers met Windows 11 staat *Slim app-beheer* (*Smart App Control*) aan. Dat kan elk programma weigeren dat het niet kent, en dan kun je Boekblok daar niet installeren.
+> **Windows waarschuwt je.** Ons installatieprogramma heeft geen certificaat, dus Windows weet niet wie het maakte. Vraag om meer informatie en kies dan om het toch uit te voeren (in het Engels *More info* en *Run anyway*). Doe dit alleen met een bestand van deze pagina. Op sommige computers met Windows 11 staat *Smart App Control* aan. Dat kan elk programma weigeren dat het niet kent, en dan kun je Boekblok daar niet installeren.
 
 > [!IMPORTANT]
 > **Voor een Mac is een bestand met `not-signed` in de naam een proefversie**, voor mensen die hem van ons kregen. Je Mac houdt hem de eerste keer tegen. Je staat hem dan toe onder *Systeeminstellingen › Privacy en beveiliging*, met **Open toch**.
