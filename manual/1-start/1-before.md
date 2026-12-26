@@ -20,7 +20,7 @@ You do not need an account, and no internet connection either. The checker that 
 
 *On a Mac*, open the disk image and drag Boekblok to the folder Applications. There are two disk images: one for Macs with Apple silicon, and one for Macs with an Intel processor. If you do not know which you have, choose *About This Mac* in the Apple menu.
 
-*On Windows*, run the installer. It needs no administrator, and installs the app for you alone. Windows does not know who made it, and warns you: choose **More info**, and then **Run anyway**. Some computers with Windows 11 have *Smart App Control* on, which can refuse every program that it does not know. Boekblok cannot be installed there.
+*On Windows*, run the installer. It needs no administrator, and installs the app for you alone. Windows does not know who made it, and warns you: choose *More info*, and then *Run anyway*. Some computers with Windows 11 have *Smart App Control* on, which can refuse every program that it does not know. Boekblok cannot be installed there.
 
 ## The window
 
