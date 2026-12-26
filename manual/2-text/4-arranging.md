@@ -1,0 +1,39 @@
+# Arranging the book
+
+The list at the left is the book in its order. What you do there happens in the ebook too, and in its table of contents.
+
+## Moving
+
+Drag a chapter to another place. You can drop it into a part, or take it out of one. With the keyboard, open the menu of the chapter and choose **Move up** or **Move down**.
+
+## Adding, splitting and joining
+
+- **New chapter** puts an empty chapter after the chosen one: ⇧⌘N, or Ctrl+Shift+N.
+- **Split here** cuts the chapter in two at the cursor: ⌃⌘Return, or Ctrl+Alt+Enter.
+- **Merge with previous** adds a chapter to the one before it: ⌃⌘J, or Ctrl+Alt+J.
+- **Make part**, in the menu of a chapter, puts a part around it. Drag the other chapters of that part into it.
+
+## Pages other than chapters
+
+A book has more than chapters. Under **Add…** you find, among others:
+
+- before the text: a title page, a copyright page, a dedication, an epigraph, a foreword, a prologue;
+- after it: an epilogue, an afterword, acknowledgements, a page about you, a list of your other books, an appendix.
+
+Boekblok fills in the title page and the copyright page from the details of the book. If you want to write one of them yourself, choose **Make editable** in its menu. From then on it is a text like any other, and no longer follows the details.
+
+If something came in as a chapter that is really a foreword or a dedication, choose **Change to** in its menu. That gives it the right form, takes away its number, and tells reading apps what it is.
+
+## A page for all your books
+
+The page about you is the same in each book, until you move house. Choose **Keep as shared page** in its menu, and add it to your other books with **Add…**. When you change it in one book and choose **Keep the changes for every book**, the others show that there is a newer version. Nothing changes in them until you say so.
+
+## Numbers
+
+Chapters are numbered by the book, and only the chapters: a prologue has no number. Whether the reader sees *3*, *Three*, *Chapter Three* or nothing at all is decided in **Design**, under **Chapter title**.
+
+If the numbers were typed in the manuscript, the book would show them twice. Boekblok sees that, and offers to remove the typed ones.
+
+## Something for one shop only
+
+A chapter or a block can be meant for some editions, such as a link to one shop. Choose **In which editions…** in the menu **Text**. What an edition leaves out stays in your text.
