@@ -8,9 +8,9 @@ Drag a chapter to another place. You can drop it into a part, or take it out of 
 
 ## Adding, splitting and joining
 
-- **New chapter** puts an empty chapter after the chosen one: ⇧⌘N, or Ctrl+Shift+N.
-- **Split here** cuts the chapter in two at the cursor: ⌃⌘Return, or Ctrl+Alt+Enter.
-- **Merge with previous** adds a chapter to the one before it: ⌃⌘J, or Ctrl+Alt+J.
+- **New chapter** puts an empty chapter after the chosen one: ⇧⌘N.
+- **Split here** cuts the chapter in two at the cursor: ⌃⌘Return.
+- **Merge with previous** adds a chapter to the one before it: ⌃⌘J.
 - **Make part**, in the menu of a chapter, puts a part around it. Drag the other chapters of that part into it.
 
 ## Pages other than chapters

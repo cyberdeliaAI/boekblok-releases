@@ -6,13 +6,13 @@ The room **Write** has the chapters at the left and the text of the chosen chapt
 
 Return starts a new paragraph. You need no empty line between paragraphs, and no tab at their start: the theme takes care of the space.
 
-Bold is ⌘B, or Ctrl+B. Italic is ⌘I, or Ctrl+I. When you select words, a small bar appears with these and more, such as small capitals.
+Bold is ⌘B. Italic is ⌘I. When you select words, a small bar appears with these and more, such as small capitals.
 
 The bar also has the kind of the paragraph. Choose **Subheading** there for a heading within the chapter. The title of the chapter is the first line of its text, and its number comes from the book: do not type it.
 
 ## Something other than a paragraph
 
-Type `/` on an empty line, or choose **Insert a block…**: ⇧⌘P, or Ctrl+Shift+P. A list appears. Type the first letters of what you want, and press Return.
+Type `/` on an empty line, or choose **Insert a block…**: ⇧⌘P. A list appears. Type the first letters of what you want, and press Return.
 
 ![A new line in a chapter with a slash on it, and below it a list of blocks to choose from.](insert.jpg "The list after a slash")
 
@@ -29,17 +29,17 @@ Type `/` on an empty line, or choose **Insert a block…**: ⇧⌘P, or Ctrl+Shi
 | Callout | A tip or a warning, set apart from the text |
 | List, numbered list, task list | What the name says |
 
-With the cursor in such a block, **This block…** lists what you can do with it: ⌥⌘B, or Ctrl+Alt+B. In a table, for instance, that is adding a row, and in a quotation adding a source.
+With the cursor in such a block, **This block…** lists what you can do with it: ⌥⌘B. In a table, for instance, that is adding a row, and in a quotation adding a source.
 
 ## Notes
 
-Put the cursor where the mark of the note must come, and choose **Note** in the menu **Text**: ⌥⌘N, or Ctrl+Alt+N. Type the note, and close it. Marks and notes get their numbers from the book, and move along when you move a paragraph.
+Put the cursor where the mark of the note must come, and choose **Note** in the menu **Text**: ⌥⌘N. Type the note, and close it. Marks and notes get their numbers from the book, and move along when you move a paragraph.
 
 In the ebook, most reading apps show a note in a small window over the page. Others go to the note, which has a link back.
 
 ## Links
 
-Select the words, and choose **Link…**: ⌃⌘L, or Ctrl+Shift+L. Search for a chapter or a heading of the book, or type a web address.
+Select the words, and choose **Link…**: ⌃⌘L. Search for a chapter or a heading of the book, or type a web address.
 
 A link to a chapter goes on working when you move or rename that chapter.
 
@@ -59,13 +59,13 @@ A sentence in French in an English book looks fine, but a voice reads it as if i
 
 ## Searching and replacing
 
-**Find…** searches the whole book: ⌘F, or Ctrl+F. You can limit it to one chapter, or to one kind of text, such as titles or notes.
+**Find…** searches the whole book: ⌘F. You can limit it to one chapter, or to one kind of text, such as titles or notes.
 
 **Find and replace…** shows every place first. Untick those that must stay as they are, and press the button. Boekblok makes a snapshot of the book before it changes anything.
 
 ## Writing in Markdown
 
-If you would rather type the signs yourself, choose **Source view**: ⌘/, or Ctrl+/. It is the same text, in the form in which it is stored. The same key goes back.
+If you would rather type the signs yourself, choose **Source view**: ⌘/. It is the same text, in the form in which it is stored. The same key goes back.
 
 ## How the text looks while you write
 

@@ -2,7 +2,7 @@
 
 ## Exporting
 
-1. Choose **Export…**: ⌘E, or Ctrl+E.
+1. Choose **Export…**: ⌘E.
 2. Tick what you need.
    - **Ebook for every shop** is one file for Kobo, Apple Books, Google Play Books, your own site and nearly every other place.
    - **Ebook for Amazon** is a file made for Kindle. Amazon accepts the other one too, but shows some things in it less well.

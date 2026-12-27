@@ -1,10 +1,10 @@
 # Settings and new versions
 
-**Settings…** is in the menu **Boekblok** on a Mac and in the menu **File** on Windows. Its key is ⌘, on a Mac and Ctrl+, on Windows. What you choose there is for the app, not for a book.
+**Settings…** is in the menu **Boekblok**. Press ⌘, to open it. What you choose there is for the app, not for a book.
 
 - **Language of the app**: English or Dutch. Every book has a language of its own, in its details.
 - **Appearance**: light, dark, or as the rest of your computer.
-- **Size of everything**: larger or smaller buttons, lists and text. ⌘= and ⌘- do the same at any moment, or on Windows Ctrl+= and Ctrl+-.
+- **Size of everything**: larger or smaller buttons, lists and text. ⌘= and ⌘- do the same at any moment.
 - **Your text while you write**: letters with or without serifs, and their size.
 - **Look for new versions**: on or off.
 

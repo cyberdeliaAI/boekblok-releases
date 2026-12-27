@@ -8,13 +8,13 @@ If the computer loses its power in the middle of a sentence, you miss at most th
 
 ## Undo
 
-**Undo** takes back the last thing that you did, whatever it was: a word, a chapter that you moved, a detail, another theme. ⌘Z, or Ctrl+Z. **Redo** does it again. The steps are there until you close the book.
+**Undo** takes back the last thing that you did, whatever it was: a word, a chapter that you moved, a detail, another theme. ⌘Z. **Redo** does it again. The steps are there until you close the book.
 
 ## Snapshots
 
 A snapshot is the whole book as it was at a certain moment. Boekblok takes them by itself: before every large change, at each export, and now and then while you work. Older ones go in time.
 
-You can also take one yourself, with **Keep a snapshot…**: ⌘S, or Ctrl+S. Give it a name, such as *Before the last chapter was rewritten*. One with a name always stays.
+You can also take one yourself, with **Keep a snapshot…**: ⌘S. Give it a name, such as *Before the last chapter was rewritten*. One with a name always stays.
 
 To go back, choose **Snapshots** in the menu **Book**. Click one to see what differs from the book now. Then bring back a single chapter with **Restore this chapter**, or everything with **Restore the book…**. Boekblok keeps the book as it is now first, so this too can be taken back.
 

@@ -2,8 +2,7 @@
 
 With Boekblok comes a second program without a window, for people who work with scripts. It does the same things in the same way.
 
-- On a Mac it is `/Applications/Boekblok.app/Contents/MacOS/boekblok`.
-- On Windows it is `boekblok.exe`, in the folder in which Boekblok is installed.
+You can find it at `/Applications/Boekblok.app/Contents/MacOS/boekblok`.
 
 Make a book, look at what is wrong with it, and export it:
 

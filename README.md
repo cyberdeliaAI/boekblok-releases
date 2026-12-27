@@ -28,7 +28,7 @@ You see the outcome for each file: **EPUBCheck: no errors**, **Text complete**. 
 <summary><b>And how Boekblok itself is tested</b></summary>
 <br>
 
-- More than 3,500 automatic tests, on macOS, Windows and Linux.
+- More than 3,500 automatic tests.
 - Our test books go through EPUBCheck in all eight editions and all six themes. It finds nothing.
 - 2,578 pages of 76 ebooks were tested for accessibility with axe-core. It finds nothing. Such a program sees only part of the problems, which is why the review is there.
 - The app was stopped, and the disk was full, at every step of saving a book. No saved text was lost.
@@ -40,24 +40,22 @@ What a program cannot promise: a shop always decides for itself, and only you se
 
 ## Download
 
+Boekblok is available for macOS only.
+
 | Your computer | File |
 |---|---|
 | **Mac with Apple silicon** (M1 and later) | `Boekblok_…_mac-arm64.dmg` |
 | **Mac with an Intel processor** | `Boekblok_…_mac-x64.dmg` |
-| **Windows 11**, or Windows 10 with WebView2 | `Boekblok_…_x64-setup.exe` |
 
 All files are under **[Releases](../../releases)**. A Mac needs macOS 14 or later. If you do not know which Mac you have, choose *About This Mac* in the Apple menu.
 
-**On a Mac**, open the disk image and drag Boekblok to the folder Applications. The files for the Mac are signed, and Apple has checked them for malicious software. **On Windows**, run the installer; it needs no administrator.
+**On a Mac**, open the disk image and drag Boekblok to the folder Applications. The files for the Mac are signed, and Apple has checked them for malicious software.
 
 With [Homebrew](https://brew.sh/) on a Mac:
 
 ```sh
 brew install --cask cyberdeliaAI/apps/boekblok
 ```
-
-> [!NOTE]
-> **Windows warns you.** Our installer has no certificate, so Windows does not know who made it. Choose **More info**, and then **Run anyway**. Do this only with a file from this page. On some computers with Windows 11, *Smart App Control* is on. It can refuse every program that it does not know, and then Boekblok cannot be installed there.
 
 ## Three rooms, one book
 

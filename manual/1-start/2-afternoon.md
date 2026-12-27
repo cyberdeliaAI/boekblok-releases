@@ -4,7 +4,7 @@ This chapter makes a whole book, once, without looking to the left or the right.
 
 ## 1. Bring in the manuscript
 
-Drag the file of your manuscript onto the window of Boekblok. Or choose **New book from a manuscript…**: ⌘N, or Ctrl+N.
+Drag the file of your manuscript onto the window of Boekblok. Or choose **New book from a manuscript…**: ⌘N.
 
 Boekblok reads the file and shows what it found: the title, the author, the language and the list of chapters. Look at three things.
 
@@ -24,7 +24,7 @@ Go through the chapters once. Look at their titles first, because the table of c
 
 ## 3. Choose a form
 
-Go to **Design**, ⌘2 or Ctrl+2. The book has a theme already. Press **Change…** to see the others, drawn with words of your own book. Try a few. Your text stays the same whatever you choose.
+Go to **Design**, ⌘2. The book has a theme already. Press **Change…** to see the others, drawn with words of your own book. Try a few. Your text stays the same whatever you choose.
 
 ## 4. Give it a cover and a description
 
@@ -34,7 +34,7 @@ Then choose **Details**. The title, the author and the language are there alread
 
 ## 5. See what is in the way
 
-Go to **Publish**, ⌘3 or Ctrl+3. Every remark in the list has a kind:
+Go to **Publish**, ⌘3. Every remark in the list has a kind:
 
 - a **Blocker** has to be solved before Boekblok makes a file;
 - a **Warning** is probably wrong, or a shop may refuse it;
@@ -44,7 +44,7 @@ Press **Show** beside a remark to go to the place. Many have a button that solve
 
 ## 6. Make the files
 
-Choose **Export…**: ⌘E, or Ctrl+E. Tick **Ebook for every shop**, and also **Ebook for Amazon** if you want to publish there. Choose a folder and press **Export**.
+Choose **Export…**: ⌘E. Tick **Ebook for every shop**, and also **Ebook for Amazon** if you want to publish there. Choose a folder and press **Export**.
 
 Boekblok makes the ebook, reads it back, compares every word with your book, and has EPUBCheck look at it. When it says **Your ebook is ready**, it is.
 

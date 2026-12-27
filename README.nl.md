@@ -28,7 +28,7 @@ Je ziet de uitslag bij elk bestand: **EPUBCheck: geen fouten**, **Tekst compleet
 <summary><b>En zo wordt Boekblok zelf getest</b></summary>
 <br>
 
-- Meer dan 3.500 automatische tests, op macOS, Windows en Linux.
+- Meer dan 3.500 automatische tests.
 - Onze proefboeken gaan door EPUBCheck in alle acht edities en alle zes thema’s. Die vindt niets.
 - 2.578 pagina’s van 76 e-books zijn met axe-core getest op toegankelijkheid. Die vindt niets. Zo’n programma ziet maar een deel van de problemen, en daarom is er de beoordeling.
 - De app is gestopt, en de schijf was vol, bij elke stap van het bewaren van een boek. Er ging geen bewaarde tekst verloren.
@@ -40,24 +40,22 @@ Wat een programma niet kan beloven: een winkel beslist altijd zelf, en alleen ji
 
 ## Downloaden
 
+Boekblok is alleen beschikbaar voor macOS.
+
 | Je computer | Bestand |
 |---|---|
 | **Mac met Apple silicon** (M1 en nieuwer) | `Boekblok_…_mac-arm64.dmg` |
 | **Mac met een Intel-processor** | `Boekblok_…_mac-x64.dmg` |
-| **Windows 11**, of Windows 10 met WebView2 | `Boekblok_…_x64-setup.exe` |
 
 Alle bestanden staan onder **[Releases](../../releases)**. Een Mac heeft macOS 14 of nieuwer nodig. Weet je niet welke Mac je hebt, kies dan *Over deze Mac* in het Apple-menu.
 
-**Op een Mac** open je de schijfkopie en sleep je Boekblok naar de map Apps. De bestanden voor de Mac zijn ondertekend, en Apple heeft ze gecontroleerd op schadelijke software. **Op Windows** start je het installatieprogramma; je hoeft geen beheerder te zijn.
+**Op een Mac** open je de schijfkopie en sleep je Boekblok naar de map Apps. De bestanden voor de Mac zijn ondertekend, en Apple heeft ze gecontroleerd op schadelijke software.
 
 Met [Homebrew](https://brew.sh/) op een Mac:
 
 ```sh
 brew install --cask cyberdeliaAI/apps/boekblok
 ```
-
-> [!NOTE]
-> **Windows waarschuwt je.** Ons installatieprogramma heeft geen certificaat, dus Windows weet niet wie het maakte. Vraag om meer informatie en kies dan om het toch uit te voeren (in het Engels *More info* en *Run anyway*). Doe dit alleen met een bestand van deze pagina. Op sommige computers met Windows 11 staat *Smart App Control* aan. Dat kan elk programma weigeren dat het niet kent, en dan kun je Boekblok daar niet installeren.
 
 ## Drie kamers, één boek
 
