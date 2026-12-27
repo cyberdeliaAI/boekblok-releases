@@ -1,0 +1,62 @@
+BOEKBLOK LICENSE
+
+Version 1, 27 December 2026
+Copyright (c) 2026 Cyberdelia
+
+
+Boekblok is free to use, at home and at work. It is not open source: the
+rights in the app stay with Cyberdelia. By using Boekblok you agree to the
+rules below. They apply to every version that comes without other terms.
+
+
+1. WHAT YOU MAY DO
+
+You may install and use Boekblok free of charge, for private and for business
+use, on as many computers as you like. You may keep copies as a backup, and pass
+copies on within your own household or organization.
+
+
+2. WHAT YOU MAY NOT DO
+
+You may not:
+
+- sell, rent or ask money for Boekblok;
+- offer Boekblok for download yourself, or make it part of another product.
+  Please link to the official page instead:
+  https://github.com/cyberdeliaAI/boekblok-releases
+  A package manager such as Homebrew may point to the download on that page;
+- change Boekblok, spread a changed version, or take the app apart, except
+  where the law gives you that right;
+- use the name or the icon in a way that suggests that something else is
+  Boekblok or comes from its maker.
+
+
+3. WHAT YOU WRITE IS YOURS
+
+Everything you write in Boekblok, and every ebook you make with it, is and
+stays yours. You may change, publish and sell your ebooks for as long as you
+like, also with the styles, ornaments and fonts that Boekblok puts in them.
+This license gives Cyberdelia no rights to them.
+
+
+4. PARTS MADE BY OTHERS
+
+Boekblok contains parts made by others. They have their own licenses, listed
+in "Third-Party Notices". This license does not limit any right that those
+licenses give you.
+
+
+5. NO WARRANTY
+
+Boekblok is provided as it is, without any warranty. You use it at your own
+risk. Keep your own backups. As far as the law allows, Cyberdelia is not
+liable for any damage that comes from using Boekblok or from not being able
+to use it, including the loss of data. Rights that the law gives you and that
+cannot be taken away stay in place.
+
+
+6. CHANGES AND END
+
+A later version of Boekblok may come with other terms. They do not change the
+terms of a version you already have. If you break the rules of this license,
+your permission ends and you must remove Boekblok. What you wrote stays yours.

@@ -101,3 +101,13 @@ In a hurry? *[A book in an afternoon](manual/1-start/2-afternoon.md)* takes you 
 - **Ebooks only.** No files for print, no PDF. Books in Hebrew, Arabic or another script from right to left are not possible yet.
 - **English and Dutch.** The app speaks both.
 - **It writes nothing for you.** There is no text generator in it.
+
+## Questions
+
+Something goes wrong, or you want to know something? Look first in the [manual](manual/README.md), then [tell it here](../../issues). Everyone can read it there, so leave out passwords, addresses and pages of your manuscript.
+
+## License
+
+Boekblok is free to use, at home and at work, on as many computers as you like. It is not open source: please do not sell it, change it or offer it for download elsewhere. What you write is yours, and so are the ebooks you make. The complete terms are in [License.txt](License.txt).
+
+Boekblok contains parts made by others. [Third-Party Notices.txt](<Third-Party Notices.txt>) names them, with their licenses.

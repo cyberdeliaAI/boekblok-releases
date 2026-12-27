@@ -99,3 +99,13 @@ Van je eerste manuscript tot een bestand in de winkel, in de volgorde waarin een
 - **Alleen e-books.** Geen bestanden voor drukwerk, geen PDF. Boeken in het Hebreeuws, Arabisch of een ander schrift van rechts naar links kunnen nog niet.
 - **Engels en Nederlands.** De app spreekt beide.
 - **Het schrijft niets voor je.** Er zit geen tekstgenerator in.
+
+## Vragen
+
+Gaat er iets mis, of wil je iets weten? Kijk eerst in de [handleiding](manual/README.md) en [vertel het dan hier](../../issues). Iedereen kan het daar lezen, dus laat wachtwoorden, adressen en bladzijden van je manuscript weg.
+
+## Licentie
+
+Boekblok is gratis te gebruiken, thuis en op je werk, op zoveel computers als je wilt. Het is geen open source: verkoop het niet, verander het niet en bied het niet ergens anders als download aan. Wat je schrijft is van jou, en de e-books die je maakt ook. De volledige voorwaarden staan in [License.txt](License.txt), in het Engels.
+
+Boekblok bevat onderdelen van anderen. [Third-Party Notices.txt](<Third-Party Notices.txt>) noemt ze, met hun licenties.
