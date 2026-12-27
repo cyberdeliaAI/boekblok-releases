@@ -94,6 +94,7 @@ Van je eerste manuscript tot een bestand in de winkel, in de volgorde waarin een
 
 ## Goed om te weten
 
+- **Gratis, en dat blijft zo.** Hier, op [boekblok.app](https://boekblok.app/nl/) en, voor de Mac, in Homebrew.
 - **Je boek blijft op je computer.** Geen account, en er wordt niets over jou of je boek verstuurd.
 - **Alleen e-books.** Geen bestanden voor drukwerk, geen PDF. Boeken in het Hebreeuws, Arabisch of een ander schrift van rechts naar links kunnen nog niet.
 - **Engels en Nederlands.** De app spreekt beide.

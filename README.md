@@ -96,6 +96,7 @@ In a hurry? *[A book in an afternoon](manual/1-start/2-afternoon.md)* takes you 
 
 ## Good to know
 
+- **Free, and it stays free.** Here, on [boekblok.app](https://boekblok.app/) and, for the Mac, in Homebrew.
 - **Your book stays on your computer.** No account, and nothing about you or your book is sent.
 - **Ebooks only.** No files for print, no PDF. Books in Hebrew, Arabic or another script from right to left are not possible yet.
 - **English and Dutch.** The app speaks both.
