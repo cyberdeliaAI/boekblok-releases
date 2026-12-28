@@ -1,4 +1,4 @@
-<p align="center"><img src="images/hero.png" alt="Boekblok: van je manuscript naar een mooi, gecontroleerd e-book. Naast de naam liggen drie pagina’s van een e-book, elk in een ander thema."></p>
+<p align="center"><img src="images/hero-nl.png" alt="Boekblok voor Mac. Van manuscript tot e-book. De editor in Klassiek met een e-reader naast een geïllustreerd boek."></p>
 
 <p align="center">
 <b><a href="../../releases">Downloaden</a></b> &nbsp;·&nbsp;
@@ -57,6 +57,8 @@ Met [Homebrew](https://brew.sh/) op een Mac:
 brew install --cask cyberdeliaAI/apps/boekblok
 ```
 
+Vraagt Homebrew of je de cask vertrouwt? [Bekijk de cask](https://github.com/cyberdeliaAI/homebrew-apps/blob/main/Casks/boekblok.rb) eerst. Met `brew trust --cask cyberdeliaAI/apps/boekblok` geef je alleen Boekblok toestemming. Herhaal daarna de installatie.
+
 **Van 0.1.0 naar 0.2.0** · Installeer deze versie één keer zelf. Gebruik je Homebrew, voer dan `brew upgrade --cask cyberdeliaAI/apps/boekblok` uit. Vanaf 0.2.0 vind je **Zoeken naar updates…** in het menu **Boekblok**. Je kiest zelf wanneer je installeert.
 
 ## Drie kamers, één boek
@@ -65,7 +67,7 @@ brew install --cask cyberdeliaAI/apps/boekblok
 
 Links je tekst, rechts de pagina van het e-book. Noten, tabellen, brieven, gedichten en afbeeldingen, als je wilt alleen met het toetsenbord. Verander je het bestand in een ander programma, dan komt dat er vanzelf bij.
 
-<img src="images/write.png" alt="De kamer Schrijven: de lijst met hoofdstukken, de tekst van een hoofdstuk, en ernaast dezelfde tekst als pagina van het e-book.">
+<img src="images/write-nl.png" alt="De hoofdstuklijst, de tekst van De controleur en hetzelfde hoofdstuk op een kleine e-reader.">
 
 ### Vormgeven
 
@@ -73,13 +75,13 @@ Zes thema’s met eigen hoofdstukopeningen, ornamenten en typografie. Kies er ee
 
 <img src="images/themes.png" alt="Dezelfde eerste pagina van een hoofdstuk in vijf thema’s: Harbour, Ribbon, Undertow, Daylight en Workbench.">
 
-<img src="images/design.png" alt="De kamer Vormgeven: manieren om de titel van een hoofdstuk te zetten, elk getekend met de tekst van het boek, en een pagina van het e-book.">
+<img src="images/design-nl.png" alt="Zes hoofdstukopeningen in het thema Haven naast een e-reader met toestelrand.">
 
 ### Uitgeven
 
 Boekblok gaat door het boek zoals een lezer en een winkel dat zouden doen, zegt waar zij over struikelen en brengt je naar de plek. Daarna maakt het in één keer een editie voor elke winkel, en [controleert ze allemaal](#vier-keer-gecontroleerd).
 
-<img src="images/publish.png" width="680" alt="Het blad na een export: twee e-books, elk met de regels EPUBCheck: geen fouten, en Tekst compleet.">
+<img src="images/publish-nl.png" alt="Uitgeven toont geen blokkades of waarschuwingen en herinnert je aan de toegankelijkheidsbeoordeling.">
 
 ## De handleiding
 

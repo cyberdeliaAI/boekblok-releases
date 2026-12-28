@@ -1,4 +1,4 @@
-<p align="center"><img src="images/hero.png" alt="Boekblok: from your manuscript to a beautiful, checked ebook. Beside the name lie three pages of an ebook, each in another theme."></p>
+<p align="center"><img src="images/hero.png" alt="Boekblok for Mac. From manuscript to ebook. The Classic editor and its e-reader beside an illustrated book."></p>
 
 <p align="center">
 <b><a href="../../releases">Download</a></b> &nbsp;·&nbsp;
@@ -57,6 +57,8 @@ With [Homebrew](https://brew.sh/) on a Mac:
 brew install --cask cyberdeliaAI/apps/boekblok
 ```
 
+If Homebrew asks you to trust the cask, [review it](https://github.com/cyberdeliaAI/homebrew-apps/blob/main/Casks/boekblok.rb) first. To trust just Boekblok, run `brew trust --cask cyberdeliaAI/apps/boekblok` and repeat the installation.
+
 **Moving from 0.1.0 to 0.2.0** · Install this release manually once. With Homebrew, run `brew upgrade --cask cyberdeliaAI/apps/boekblok`. From 0.2.0, use **Check for updates…** in the **Boekblok** menu. You choose when to install.
 
 ## Three rooms, one book
@@ -65,7 +67,7 @@ brew install --cask cyberdeliaAI/apps/boekblok
 
 Your text at the left, the page of the ebook at the right. Notes, tables, letters, verse and pictures, all with the keyboard if you like. If you change the file in another program, the change comes in by itself.
 
-<img src="images/write.png" alt="The room Write: the list of chapters, the text of a chapter, and beside it the same text as a page of the ebook.">
+<img src="images/write.png" alt="The chapter list, the text of The Auditor and a small e-reader showing the same chapter.">
 
 ### Design
 
@@ -73,13 +75,13 @@ Six themes with their own chapter openings, ornaments and typography. Choose one
 
 <img src="images/themes.png" alt="The same first page of a chapter in five themes: Harbour, Ribbon, Undertow, Daylight and Workbench.">
 
-<img src="images/design.png" alt="The room Design: ways to set the title of a chapter, each drawn with the text of the book, and a page of the ebook.">
+<img src="images/design.png" alt="Six chapter openings in the Harbour theme beside a framed e-reader.">
 
 ### Publish
 
 Boekblok goes through the book as a reader and a shop would, says what they would stumble over, and takes you to the place. Then it makes an edition for each shop in one go, and [checks every one of them](#checked-four-times-over).
 
-<img src="images/publish.png" width="680" alt="The sheet after an export: two ebooks, each with the lines EPUBCheck: no errors, and Text complete.">
+<img src="images/publish.png" alt="The Publish view shows no blockers or warnings and a reminder to review accessibility.">
 
 ## The manual
 
