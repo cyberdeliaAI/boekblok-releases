@@ -1,5 +1,7 @@
 # Preparing Markdown
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/2-text/2-markdown.md) · [Deutsch](../de/2-text/2-markdown.md) · [Français](../fr/2-text/2-markdown.md) · [Español](../es/2-text/2-markdown.md)
+
 Markdown is plain text with a few signs. A line that starts with `#` is a title, words between asterisks are in italics. If you write in Obsidian, iA Writer, Kladje or any editor for plain text, you probably use it already. *Markdown at a glance*, at the back of this manual, has the signs that Boekblok knows.
 
 ## One file, or a folder
@@ -24,3 +26,7 @@ If you do not know which, copy. You can always change from following to copying 
 ## Obsidian and Pandoc
 
 Boekblok also reads the additions of two other programs: links such as `[[another note]]` and comments between `%%` from Obsidian, and the signs that Pandoc adds. It sees by itself which kind your text is, and shows it under **Markdown**. Change it there if it is wrong.
+
+---
+
+[← Preparing a Word manuscript](1-word.md) · [Contents](../README.md) · [Writing →](3-writing.md)

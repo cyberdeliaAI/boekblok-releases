@@ -1,5 +1,7 @@
 # Settings and new versions
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/5-safe/3-settings.md) · [Deutsch](../de/5-safe/3-settings.md) · [Français](../fr/5-safe/3-settings.md) · [Español](../es/5-safe/3-settings.md)
+
 **Settings…** is in the menu **Boekblok**. Press ⌘, to open it. What you choose there is for the app, not for a book.
 
 - **Language of the app**: English, Dutch, German, French or Spanish. English is the fallback. Every book has a language of its own, in its details.
@@ -20,3 +22,7 @@ When an update is available, the first screen says so. Nothing is installed by i
 The new version takes the place of the old one when you quit. **Restart now** does it at once, after everything that you typed has been saved. If something goes wrong on the way, the version that you had stays as it was.
 
 Your books and settings are not touched by this. Boekblok only accepts a new version that carries the signature of its maker.
+
+---
+
+[← Your files and your privacy](2-files.md) · [Contents](../README.md) · [When something goes wrong →](4-trouble.md)

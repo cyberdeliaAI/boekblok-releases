@@ -1,8 +1,10 @@
 # Designing
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/3-look/1-design.md) · [Deutsch](../de/3-look/1-design.md) · [Français](../fr/3-look/1-design.md) · [Español](../es/3-look/1-design.md)
+
 An ebook is not a printed page. The person who reads it chooses the size of the letters, often the font, and whether the page is light or dark. What you design is how the parts of the book relate to each other: how a chapter opens, what stands between two scenes, how a quotation differs from the text around it.
 
-![The room Design. At the left six forms for the title of a chapter, drawn with the words of the book; at the right a page.](design.jpg "The room Design")
+![The room Design. At the left six forms for the title of a chapter, drawn with the words of the book; at the right a page.](../../images/design.webp)
 
 ## Themes
 
@@ -52,3 +54,7 @@ If you have made something that you want to use again, choose **Save as theme…
 ## Your own CSS
 
 If you know CSS, **Write CSS…** lets you add rules that come after those of the theme. Boekblok says which rules reading apps ignore and which ones a shop refuses. At the export you can leave your own CSS out, to see whether it is the cause of a problem.
+
+---
+
+[← Starting from an ebook](../2-text/6-ebook.md) · [Contents](../README.md) · [The preview →](2-preview.md)

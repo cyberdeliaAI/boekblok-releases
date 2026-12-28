@@ -1,5 +1,7 @@
 # Keyboard shortcuts
 
+[Contents](README.md) · **English** · [Nederlands](nl/8-keys.md) · [Deutsch](de/8-keys.md) · [Français](fr/8-keys.md) · [Español](es/8-keys.md)
+
 You will find the full list in the app, under **Keyboard shortcuts** in the menu **Help**. These are the ones that you will use most.
 
 | Command | Mac |
@@ -37,3 +39,7 @@ You will find the full list in the app, under **Keyboard shortcuts** in the menu
 | Show everything smaller | ⌘- |
 | Settings… | ⌘, |
 | Boekblok help | ⇧⌘/ |
+
+---
+
+[← From the command line](7-command.md) · [Contents](README.md) · [Words →](9-words.md)

@@ -1,5 +1,7 @@
 # From the command line
 
+[Contents](README.md) · **English** · [Nederlands](nl/7-command.md) · [Deutsch](de/7-command.md) · [Français](fr/7-command.md) · [Español](es/7-command.md)
+
 Boekblok includes a command-line tool for use in Terminal and in scripts.
 
 You can find it at `/Applications/Boekblok.app/Contents/MacOS/boekblok`.
@@ -24,3 +26,7 @@ boekblok build "The Harbour" --profile universal --profile kindle --out ebooks
 | `pack`, `unpack` | Puts a book in one file, and takes it out again |
 
 Each command explains itself with `--help`. With `--json`, most of them give their answer in a form that another program can read. `build` ends with 0 only when every file was made, compared and checked by EPUBCheck.
+
+---
+
+[← Markdown at a glance](6-markdown.md) · [Contents](README.md) · [Keyboard shortcuts →](8-keys.md)

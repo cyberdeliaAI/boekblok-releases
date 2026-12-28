@@ -1,5 +1,7 @@
 # When something goes wrong
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/5-safe/4-trouble.md) · [Deutsch](../de/5-safe/4-trouble.md) · [Français](../fr/5-safe/4-trouble.md) · [Español](../es/5-safe/4-trouble.md)
+
 If you have unsaved changes, keep the window open. Copy the text into another file if necessary. You can find previously saved text in the book folder and earlier versions in your snapshots.
 
 | What you see | What to do |
@@ -20,3 +22,7 @@ If the app or the computer stopped at a bad moment, a line at the top says so wh
 ## Reporting a problem
 
 **Report a problem…**, in the menu **Help**, makes a small text file. It says which version you have, on which system, and which kinds of issues the open book has. There are no words, names or titles of yours in it. Read it before you send it, and add what you did, what you expected, and what happened.
+
+---
+
+[← Settings and new versions](3-settings.md) · [Contents](../README.md) · [Markdown at a glance →](../6-markdown.md)

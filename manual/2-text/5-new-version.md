@@ -1,5 +1,7 @@
 # When the text comes back
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/2-text/5-new-version.md) · [Deutsch](../de/2-text/5-new-version.md) · [Français](../fr/2-text/5-new-version.md) · [Español](../es/2-text/5-new-version.md)
+
 You made a book, and then your editor sends the manuscript with corrections. Or you went on writing in Word yourself. You need not start again.
 
 ## Taking in a new version
@@ -21,3 +23,7 @@ Linked Markdown files are read-only in Boekblok. Save changes in your own editor
 ## Text in the book folder
 
 If you edit a file in the book folder in two programs at once, Boekblok lets you compare conflicting changes and choose which version to keep.
+
+---
+
+[← Arranging the book](4-arranging.md) · [Contents](../README.md) · [Starting from an ebook →](6-ebook.md)

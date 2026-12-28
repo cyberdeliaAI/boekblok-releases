@@ -1,5 +1,7 @@
 # Starting from an ebook
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/2-text/6-ebook.md) · [Deutsch](../de/2-text/6-ebook.md) · [Français](../fr/2-text/6-ebook.md) · [Español](../es/2-text/6-ebook.md)
+
 You may only have the EPUB left, or you may want to redesign an older edition. Boekblok reads EPUB and Kobo EPUB files, as well as HTML, XHTML and HTMLZ. Bring one in as you do a manuscript: drop it on the window, or choose **New book from a manuscript…**.
 
 It does not matter which program made the file. The EPUB itself is not changed.
@@ -50,3 +52,7 @@ Bring in only a book that is yours, or that you may use.
 ## A newer file
 
 If you get a newer EPUB of the same book, it can come in as any other new version: choose **New version of the text file…**. Only the text and its images are compared. The details and the cover stay as they are in your book.
+
+---
+
+[← When the text comes back](5-new-version.md) · [Contents](../README.md) · [Designing →](../3-look/1-design.md)

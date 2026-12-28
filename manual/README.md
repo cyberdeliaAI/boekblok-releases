@@ -1,12 +1,14 @@
 # The Boekblok manual
 
-<img src="../images/manual.jpg" width="230" align="right" alt="The cover of the manual.">
+**English** · [Nederlands](nl/README.md) · [Deutsch](de/README.md) · [Français](fr/README.md) · [Español](es/README.md)
 
-You do not have to read it from the front. With a manuscript ready, *[A book in an afternoon](1-start/2-afternoon.md)* takes you to a finished file. The pages after it say more about each step.
+<img src="../images/manual.jpg" width="160" align="right" alt="The Boekblok manual">
 
-Download the EPUB manual in your language.
+Design your book, check the text and export an EPUB.
 
-[English](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual.epub) · [Nederlands](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-nl.epub) · [Deutsch](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-de.epub) · [Français](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-fr.epub) · [Español](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-es.epub)
+Start here if your manuscript is ready → **[A book in an afternoon](1-start/2-afternoon.md)**
+
+**[Download the manual as an EPUB](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual.epub)** · [Back to Boekblok](../README.md)
 
 - [About this manual](0-about.md)
 
@@ -43,11 +45,11 @@ Download the EPUB manual in your language.
 - [Settings and new versions](5-safe/3-settings.md)
 - [When something goes wrong](5-safe/4-trouble.md)
 
-## To look up
+## Reference
 
 - [Markdown at a glance](6-markdown.md)
 - [From the command line](7-command.md)
 - [Keyboard shortcuts](8-keys.md)
 - [Words](9-words.md)
 
-[Back to the front page](../README.md)
+[Back to Boekblok](../README.md)

@@ -1,5 +1,7 @@
 # Arranging the book
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/2-text/4-arranging.md) · [Deutsch](../de/2-text/4-arranging.md) · [Français](../fr/2-text/4-arranging.md) · [Español](../es/2-text/4-arranging.md)
+
 The list at the left is the book in its order. What you do there happens in the ebook too, and in its table of contents.
 
 Each chapter has a menu: click on it with the right button of the mouse, or choose it and open the menu with the three dots below the list.
@@ -43,3 +45,7 @@ If the numbers were typed in the manuscript, the book would show them twice. Boe
 ## Something for one shop only
 
 A chapter or a block can be meant for some editions, such as a link to one shop. Choose **In which editions…** in the menu **Text**. What an edition leaves out stays in your text.
+
+---
+
+[← Writing](3-writing.md) · [Contents](../README.md) · [When the text comes back →](5-new-version.md)

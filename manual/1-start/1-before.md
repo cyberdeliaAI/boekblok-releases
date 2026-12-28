@@ -1,5 +1,7 @@
 # Before you begin
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/1-start/1-before.md) · [Deutsch](../de/1-start/1-before.md) · [Français](../fr/1-start/1-before.md) · [Español](../es/1-start/1-before.md)
+
 ## What Boekblok is for
 
 Boekblok makes ebooks in the EPUB format. That is the format that Kobo, Apple Books, Google Play Books and most other shops ask for, and that Amazon turns into its own when you upload it.
@@ -28,7 +30,7 @@ At the left of the window is the spine of your book. Each book has a cloth of it
 - **Design** is for how the book looks.
 - **Publish** is for whether the book is ready, and for making the files.
 
-![The window of Boekblok with an open book. At the left the spine with the three rooms, then the list of chapters, the text of a chapter, and a page of the ebook.](window.jpg "The room Write, with the preview at the right")
+![The window of Boekblok with an open book. At the left the spine with the three rooms, then the list of chapters, the text of a chapter, and a page of the ebook.](../../images/write.webp)
 
 The book is the same in every room. What you see beside it differs. Below the three rooms is **Books**, the list of all your books.
 
@@ -39,3 +41,7 @@ If you make the window narrow, or show everything much larger, the parts no long
 ## Finding a command
 
 Everything that Boekblok can do is in its menus. If you know what you want but not where it is, press ⌘K. Type a word of what you are looking for, such as *cover* or *split*, and press Return.
+
+---
+
+[← About this manual](../0-about.md) · [Contents](../README.md) · [A book in an afternoon →](2-afternoon.md)

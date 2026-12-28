@@ -1,10 +1,12 @@
 # Checking
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/4-publish/2-checking.md) · [Deutsch](../de/4-publish/2-checking.md) · [Français](../fr/4-publish/2-checking.md) · [Español](../es/4-publish/2-checking.md)
+
 The room **Publish** has a list of everything that stands between your book and its readers. It is kept up to date while you work: solve something, and it is gone from the list.
 
 At the top stands how far you are, with the three things that every book needs: the **Details**, the **Cover** and the **Accessibility review**. Click one to go there.
 
-![The room Publish. It says Almost ready, with the details, the cover and the accessibility review, and below them two warnings with buttons.](publish.jpg "Two things are left to do")
+![The Publish view shows the details, cover and accessibility review alongside the text and preview.](../../images/checks.webp)
 
 ## Three kinds
 
@@ -25,3 +27,7 @@ When the list is long, **Show** above it lets you choose what you see: only the 
 ## When you know better
 
 Not everything that looks wrong is wrong. You may have included the same text twice on purpose. Choose **Accept…** and write why, in your own words. Your reason appears in the export report. If you change that passage, Boekblok checks it again.
+
+---
+
+[← The cover and the details](1-details.md) · [Contents](../README.md) · [Making the files →](3-exporting.md)

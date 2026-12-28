@@ -1,8 +1,12 @@
 # A book in an afternoon
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/1-start/2-afternoon.md) · [Deutsch](../de/1-start/2-afternoon.md) · [Français](../fr/1-start/2-afternoon.md) · [Español](../es/1-start/2-afternoon.md)
+
 This chapter makes a whole book, once, without looking to the left or the right. Take a manuscript of your own, or choose **Open the example** in the menu **File** and follow along with that.
 
 ## 1. Bring in the manuscript
+
+![Drop a manuscript in the welcome window or open the example book.](../../images/new-book.jpg)
 
 Drag the file of your manuscript onto the window of Boekblok. Or choose **New book from a manuscript…**: ⌘N.
 
@@ -11,8 +15,6 @@ Boekblok reads the file and shows what it found: the title, the author, the lang
 1. *Are the chapters right?* If a part or a scene stands in the list as a chapter, change **Heading levels**.
 2. *Is the language right?* It decides how words are hyphenated and how a voice pronounces them.
 3. *What does the report say?* Everything that Word had and an ebook does not is in it, such as page numbers and comments.
-
-![The screen for a new book. At the left the title, the authors and the language; in the middle what was found, with the list of chapters; at the right a page.](new-book.jpg "What Boekblok found in a Word file")
 
 Then press **Make book**. Your own file has not changed.
 
@@ -49,3 +51,7 @@ Choose **Export…**: ⌘E. Tick **Ebook for every shop**, and also **Ebook for 
 Boekblok makes the ebook, reads it back, compares every word with your book, and has EPUBCheck look at it. **Your ebook is ready** means the export passed the text check and EPUBCheck found no errors.
 
 Open the file on your own phone, tablet or e-reader before you send it anywhere. No preview replaces that.
+
+---
+
+[← Before you begin](1-before.md) · [Contents](../README.md) · [Preparing a Word manuscript →](../2-text/1-word.md)

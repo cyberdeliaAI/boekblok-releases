@@ -1,5 +1,7 @@
 # A book for every reader
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/4-publish/4-everyone.md) · [Deutsch](../de/4-publish/4-everyone.md) · [Français](../fr/4-publish/4-everyone.md) · [Español](../es/4-publish/4-everyone.md)
+
 Some people listen to a book. Others read it in very large letters, or on a black page. An ebook can do that better than any printed book, provided that it was made for it.
 
 ## What Boekblok does by itself
@@ -24,3 +26,7 @@ You do not have to do the review. The ebook then simply does not claim anything.
 ## The law
 
 Since 28 June 2025 the European Accessibility Act has set rules for ebooks that are sold to consumers in the European Union. There are exceptions, such as for very small businesses that provide a service. What applies to you depends on your country and your situation. See the help for more. For questions about your own situation, contact the authority in your country.
+
+---
+
+[← Making the files](3-exporting.md) · [Contents](../README.md) · [Undo and snapshots →](../5-safe/1-undo.md)

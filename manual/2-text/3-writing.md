@@ -1,5 +1,7 @@
 # Writing
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/2-text/3-writing.md) · [Deutsch](../de/2-text/3-writing.md) · [Français](../fr/2-text/3-writing.md) · [Español](../es/2-text/3-writing.md)
+
 The room **Write** has the chapters at the left and the text of the chosen chapter in the middle. It shows the text as it reads, without the signs of Markdown.
 
 ## Paragraphs and words
@@ -14,7 +16,7 @@ The bar also has the kind of the paragraph. Choose **Subheading** there for a he
 
 Type `/` on an empty line, or choose **Insert a block…**: ⇧⌘P. A list appears. Type the first letters of what you want, and press Return.
 
-![A new line in a chapter with a slash on it, and below it a list of blocks to choose from.](insert.jpg "The list after a slash")
+![Choose the type of block to insert in the text.](../../images/insert.jpg)
 
 | Block | For |
 |---|---|
@@ -70,3 +72,7 @@ If you would rather type the signs yourself, choose **Source view**: ⌘/. It is
 ## How the text looks while you write
 
 **Settings…** has a choice of letters and four sizes for the text in this room. They are for your eyes alone. The book keeps the letters of its theme.
+
+---
+
+[← Preparing Markdown](2-markdown.md) · [Contents](../README.md) · [Arranging the book →](4-arranging.md)

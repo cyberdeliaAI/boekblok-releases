@@ -1,5 +1,7 @@
 # The preview
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/3-look/2-preview.md) · [Deutsch](../de/3-look/2-preview.md) · [Français](../fr/3-look/2-preview.md) · [Español](../es/3-look/2-preview.md)
+
 The preview shows the page as the ebook has it. It is made by the same part of the program that makes the file, so what is on it is also in the book.
 
 What it cannot be is every device at once. Each e-reader and each reading app sets pages in a way of its own. That is why it says **Approximation**.
@@ -27,3 +29,7 @@ Under the button with the letters *Aa* are the settings that a reader has: the s
 Choose **Open in…** below the page to open a temporary copy in a reading app on your Mac, such as Apple Books. Boekblok runs its checks when you export the book.
 
 A link in your book to a web page does not open here. Boekblok shows the address, and you can copy it.
+
+---
+
+[← Designing](1-design.md) · [Contents](../README.md) · [The cover and the details →](../4-publish/1-details.md)

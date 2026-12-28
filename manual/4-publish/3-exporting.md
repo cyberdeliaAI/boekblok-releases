@@ -1,5 +1,7 @@
 # Making the files
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/4-publish/3-exporting.md) · [Deutsch](../de/4-publish/3-exporting.md) · [Français](../fr/4-publish/3-exporting.md) · [Español](../es/4-publish/3-exporting.md)
+
 ## Exporting
 
 1. Choose **Export…**: ⌘E.
@@ -24,7 +26,7 @@ At the **Text compared** step, Boekblok reopens the file and compares its text w
 | **The ebook did not pass the checks and was not saved** | The message says what is wrong and where |
 | **The ebook was made, but EPUBCheck did not run** | The file is there. Do not send it to a shop yet, and try again |
 
-![The sheet after an export. It says Your ebook is ready, with the names of the files.](ready.jpg "The files are made and checked")
+![The sheet after an export. It says Your ebook is ready, with the names of the files.](../../images/publish.webp)
 
 Below that is what has changed since the last time that you exported.
 
@@ -49,3 +51,7 @@ Save the book at the shop as a draft first. Every shop has a preview of its own.
 ## More than one book
 
 In the list of books you can tick several and export them in one go. That is useful when you have changed the page about yourself in all of them.
+
+---
+
+[← Checking](2-checking.md) · [Contents](../README.md) · [A book for every reader →](4-everyone.md)

@@ -1,5 +1,7 @@
 # Preparing a Word manuscript
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/2-text/1-word.md) · [Deutsch](../de/2-text/1-word.md) · [Français](../fr/2-text/1-word.md) · [Español](../es/2-text/1-word.md)
+
 Boekblok reads .docx files. It does not need a template, and most manuscripts can come in as they are. Two habits make the difference between a book that is right at once and one in which you have to repair things.
 
 At import you can add a title page and a visible table of contents. Untick either option if the manuscript already includes that page. Footnotes stay with the chapter. Endnotes appear on a separate page at the back. Select a note number to read the note, then its return link to go back.
@@ -39,3 +41,7 @@ The report lists omitted items, with counts and short excerpts. Compare any pass
 ## An older file, or a file with a password
 
 A .doc file is of an older kind. Open it in Word and save it as .docx. A file with a password cannot be read; save a copy without one.
+
+---
+
+[← A book in an afternoon](../1-start/2-afternoon.md) · [Contents](../README.md) · [Preparing Markdown →](2-markdown.md)

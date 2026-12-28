@@ -1,5 +1,7 @@
 # Undo and snapshots
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/5-safe/1-undo.md) · [Deutsch](../de/5-safe/1-undo.md) · [Français](../fr/5-safe/1-undo.md) · [Español](../es/5-safe/1-undo.md)
+
 ## Saving
 
 There is no command to save. What you type is stored after a moment, and at once when you go to another chapter or leave the app. Beside the title of the book stands **Saved**, or **Saving…** while it is busy.
@@ -21,3 +23,7 @@ To go back, choose **Snapshots** in the menu **Book**. Click one to see what dif
 ## A copy on another disk
 
 Snapshots are in the same folder as the book. If the disk fails, they are gone with it. So keep a copy elsewhere. **Save a copy as one file…**, in the list of books, puts everything in one file. Put that on another disk or send it to yourself. To open it, choose **Open book…**.
+
+---
+
+[← A book for every reader](../4-publish/4-everyone.md) · [Contents](../README.md) · [Your files and your privacy →](2-files.md)

@@ -1,5 +1,7 @@
 # Words
 
+[Contents](README.md) · **English** · [Nederlands](nl/9-words.md) · [Deutsch](de/9-words.md) · [Français](fr/9-words.md) · [Español](es/9-words.md)
+
 EPUB
 : The format of ebooks that nearly all shops use. A file in this format ends in `.epub`.
 
@@ -26,3 +28,7 @@ Metadata
 
 ISBN
 : The number by which the book trade knows an edition of a book.
+
+---
+
+[← Keyboard shortcuts](8-keys.md) · [Contents](README.md)

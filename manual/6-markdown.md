@@ -1,5 +1,7 @@
 # Markdown at a glance
 
+[Contents](README.md) · **English** · [Nederlands](nl/6-markdown.md) · [Deutsch](de/6-markdown.md) · [Français](fr/6-markdown.md) · [Español](es/6-markdown.md)
+
 These signs are for the **Source view**, and for texts that you write in another program. In the text view you need none of them.
 
 | You type | You get |
@@ -99,3 +101,7 @@ Il était une fois un bateau.
 
 </div>
 ```
+
+---
+
+[← When something goes wrong](5-safe/4-trouble.md) · [Contents](README.md) · [From the command line →](7-command.md)

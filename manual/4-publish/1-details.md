@@ -1,12 +1,14 @@
 # The cover and the details
 
+[Contents](../README.md) · **English** · [Nederlands](../nl/4-publish/1-details.md) · [Deutsch](../de/4-publish/1-details.md) · [Français](../fr/4-publish/1-details.md) · [Español](../es/4-publish/1-details.md)
+
 Shops know your book by two things: the cover, and what you say about it. Both stay in the ebook as well, so that a reading app can show and sort it.
 
 ## The cover
 
 Choose **Cover** in the menu **Book**, and then **Choose image…**, or drop a picture on that screen. It must be a JPEG or a PNG, with at least 1,400 pixels on its short side. Upright covers of about 1,600 by 2,560 pixels do well everywhere.
 
-![The screen for the cover, with the cover large, and small beside it as in the list of a shop and on a reader without colour.](cover.jpg "The cover as a buyer sees it")
+![The screen for the cover, with the cover large, and small beside it as in the list of a shop and on a reader without colour.](../../images/cover.jpg)
 
 Beside the cover you see it **In the list of a shop**, the size at which most people see it for the first time, and **On an e-reader without colour**. Can you still read the title in both? If not, that is worth another look at the design of the cover.
 
@@ -35,3 +37,7 @@ Choose **Details** in the menu **Book**. Not everything has to be filled in. Wha
 **Rights holder** and the year of copyright appear on the copyright page.
 
 What you save here can be undone, as anything else.
+
+---
+
+[← The preview](../3-look/2-preview.md) · [Contents](../README.md) · [Checking →](2-checking.md)
