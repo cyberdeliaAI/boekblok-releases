@@ -1,6 +1,6 @@
 # Starting from an ebook
 
-Perhaps the ebook is all that you have left of a book, or you want to give an older one a new form. Boekblok reads EPUB and Kobo EPUB files, as well as HTML, XHTML and HTMLZ. Bring one in as you do a manuscript: drop it on the window, or choose **New book from a manuscript…**.
+You may only have the EPUB left, or you may want to redesign an older edition. Boekblok reads EPUB and Kobo EPUB files, as well as HTML, XHTML and HTMLZ. Bring one in as you do a manuscript: drop it on the window, or choose **New book from a manuscript…**.
 
 It does not matter which program made the file. The EPUB itself is not changed.
 
@@ -20,7 +20,7 @@ The copy uses your import choices. Publication details and the design belong to 
 
 - The chapters and parts, as the table of contents of the ebook has them. A title that is only large words on the page is found as well, when the table of contents names it.
 - In an ebook where every heading looks the same to a computer, the ones that say *Chapter 1*, *Chapter 2* and so on are the chapters. The others between them become headings within the chapter. The report names them.
-- A page with only an image that has a name in the table of contents, such as a drawn title page. The name stays in the list and is not put above the image. In its menu you can show it with **With the title on the page**.
+- A page with only an image that has a name in the table of contents, such as a drawn title page. The name stays in the list and is not put above the image. In its menu you can show it with **Show the title on the page**.
 - Notes, images, tables, lists, links, poems and breaks between scenes.
 - The title, the authors, the translator and other people, the language, the description, the publisher and the series.
 - The cover, when it is a JPEG or PNG image.

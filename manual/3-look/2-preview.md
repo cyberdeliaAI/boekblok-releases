@@ -24,6 +24,6 @@ Under the button with the letters *Aa* are the settings that a reader has: the s
 - **Links** lists every link and where it goes.
 - **Listen order** shows what a voice says, in the order in which it says it.
 
-**Open in…**, below the page, makes the ebook for a moment and opens it in a reading app on this computer, such as Apple Books. That is the real thing, and the best test of all before the export.
+Choose **Open in…** below the page to open a temporary copy in a reading app on your Mac, such as Apple Books. Boekblok runs its checks when you export the book.
 
 A link in your book to a web page does not open here. Boekblok shows the address, and you can copy it.

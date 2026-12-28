@@ -17,7 +17,7 @@ Files such as `README.md` or a folder with notes are listed, but not ticked. Tic
 For Markdown you choose what the book does with your files:
 
 - **Copy them into the book.** The book has its own text. You go on writing in Boekblok, or in any editor in the folder of the book.
-- **Use the files where they are.** You go on writing in your own program, and the book follows. Every time you save there, the text and the preview change here. In Boekblok itself you cannot type in such a text.
+- **Use the files where they are.** You go on writing in your own program, and the book follows. Every time you save there, the text and the preview change here. In Boekblok, linked files are read-only. Edit them in your own program and save the changes there.
 
 If you do not know which, copy. You can always change from following to copying later, with **Collect files into the book…**.
 

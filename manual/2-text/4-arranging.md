@@ -28,7 +28,7 @@ If something came in as a chapter that is really a foreword or a dedication, cho
 
 A chapter that stays a chapter but should not count, such as a warning before the first one, gets **Without a number** in its menu. The chapters after it count on as if it were not there. **With a number** gives it back.
 
-A page does not have to show its title. For a page with only a map or a drawn title, choose **Without the title on the page** in its menu. The title stays in your text and in the table of contents, and the editor shows it dimmed. **With the title on the page** puts it back.
+A page does not have to show its title. For a page with only a map or a drawn title, choose **Hide the title on the page** in its menu. The title stays in your text and in the table of contents, and the editor shows it dimmed. **Show the title on the page** puts it back.
 
 ## A page for all your books
 

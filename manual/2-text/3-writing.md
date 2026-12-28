@@ -22,9 +22,9 @@ Type `/` on an empty line, or choose **Insert a block…**: ⇧⌘P. A list appe
 | Scene break | The jump between two scenes. The theme decides what it looks like |
 | Image | A photograph or a drawing, with a description and a caption |
 | Table | Rows and columns |
-| Letter | A letter, an email or a note that one of your people reads |
+| Letter | A letter, an email or a note that one of your characters reads |
 | Conversation | Messages on a phone |
-| Verse | Poems and songs: the ends of the lines stay where you put them |
+| Poem | Poems and songs: the ends of the lines stay where you put them |
 | Epigraph | A motto at the head of a chapter |
 | Callout | A tip or a warning, set apart from the text |
 | List, numbered list, task list | What the name says |

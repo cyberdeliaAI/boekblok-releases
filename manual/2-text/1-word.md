@@ -2,6 +2,8 @@
 
 Boekblok reads .docx files. It does not need a template, and most manuscripts can come in as they are. Two habits make the difference between a book that is right at once and one in which you have to repair things.
 
+At import you can add a title page and a visible table of contents. Untick either option if the manuscript already includes that page. Footnotes stay with the chapter. Endnotes appear on a separate page at the back. Select a note number to read the note, then its return link to go back.
+
 ## Use heading styles
 
 Give each chapter title the style *Heading 1*, and a heading within a chapter *Heading 2*. If the book has parts, give the parts *Heading 1* and the chapters *Heading 2*.
@@ -12,7 +14,7 @@ A title that is only large and bold looks like a heading to you, but nothing in 
 
 Many authors press Return twice between paragraphs, and three times between scenes. Boekblok looks at what the whole manuscript does. If empty paragraphs only make space, it leaves them out. If they stand here and there between paragraphs of running text, it takes them as breaks between scenes. You can decide this yourself with **Take empty paragraphs between text as scene breaks**.
 
-A line with signs between scenes, such as `* * *` or `#`, is always recognised.
+A line with signs between scenes, such as `* * *` or `#`, is recognised as a scene break.
 
 ## What comes along
 
@@ -32,7 +34,7 @@ Some of what Word holds has no meaning in an ebook: headers, footers, page numbe
 
 Comments are not in the book either. The report lists them, with who made them, so that you can still deal with a remark that you had forgotten.
 
-The report names each thing that stayed behind, with how often it occurred and some of the words. Not one word of your text goes missing without a line about it. If Boekblok cannot be sure of that, it makes no book and says why.
+The report lists omitted items, with counts and short excerpts. Compare any passage it marks as possibly incomplete with the original.
 
 ## An older file, or a file with a password
 

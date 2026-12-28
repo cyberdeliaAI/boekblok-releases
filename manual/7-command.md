@@ -1,10 +1,10 @@
 # From the command line
 
-With Boekblok comes a second program without a window, for people who work with scripts. It does the same things in the same way.
+Boekblok includes a command-line tool for use in Terminal and in scripts.
 
 You can find it at `/Applications/Boekblok.app/Contents/MacOS/boekblok`.
 
-Make a book, look at what is wrong with it, and export it:
+The example below creates a book, checks it and exports two editions. Create the `ebooks` folder first. If Terminal cannot find `boekblok`, use the full path above.
 
 ```
 boekblok new "The Harbour" --from harbour.docx --author "A. Writer"
@@ -17,7 +17,7 @@ boekblok build "The Harbour" --profile universal --profile kindle --out ebooks
 | `new` | Makes a book from a Word file, an EPUB, a Markdown file, a folder or a ZIP archive |
 | `check` | Lists what is wrong, and with `--epub` also checks a finished file |
 | `build` | Makes the ebooks, reads them back and checks them |
-| `accept` | Accepts a remark, with a reason |
+| `accept` | Accepts an issue, with a reason |
 | `info` | Says what is in a book |
 | `diff` | Compares two ebooks by what a reader would notice |
 | `exports` | Says what was exported, and what is out of date |

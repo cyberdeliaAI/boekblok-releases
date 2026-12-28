@@ -29,10 +29,10 @@ You see the outcome for each file: **EPUBCheck: no errors**, **Text complete**. 
 <br>
 
 - More than 3,500 automatic tests.
-- Our test books go through EPUBCheck in all eight editions and all six themes. It finds nothing.
-- 2,578 pages of 76 ebooks were tested for accessibility with axe-core. It finds nothing. Such a program sees only part of the problems, which is why the review is there.
+- We check sample EPUBs with EPUBCheck across all twelve book themes.
+- We run axe-core on exported pages to catch accessibility problems. A manual review covers questions automated tools cannot answer.
 - The app was stopped, and the disk was full, at every step of saving a book. No saved text was lost.
-- The [manual](manual/README.md) is a book of Boekblok itself: 0 errors and 0 warnings.
+- We use Boekblok to publish all five editions of the [manual](manual/README.md) and check each one with EPUBCheck.
 
 What a program cannot promise: a shop always decides for itself, and only you see whether a page is as you want it. So look through your book once before you upload it.
 
@@ -59,7 +59,7 @@ brew install --cask cyberdeliaAI/apps/boekblok
 
 If Homebrew asks you to trust the cask, [review it](https://github.com/cyberdeliaAI/homebrew-apps/blob/main/Casks/boekblok.rb) first. To trust just Boekblok, run `brew trust --cask cyberdeliaAI/apps/boekblok` and repeat the installation.
 
-**Moving from 0.1.0 to 0.2.0** · Install this release manually once. With Homebrew, run `brew upgrade --cask cyberdeliaAI/apps/boekblok`. From 0.2.0, use **Check for updates…** in the **Boekblok** menu. You choose when to install.
+**Updating to 0.3.0** · In 0.2.0, choose **Boekblok → Check for updates…**. If you have 0.1.0, install the new version manually. For Homebrew installations, run `brew upgrade --cask cyberdeliaAI/apps/boekblok`.
 
 ## Three rooms, one book
 
@@ -71,7 +71,7 @@ Your text at the left, the page of the ebook at the right. Notes, tables, letter
 
 ### Design
 
-Six themes with their own chapter openings, ornaments and typography. Choose one, then change what you want. The preview shows your own text, on an e-reader, a phone or a tablet, with large letters and on a dark page too.
+Choose from twelve book themes. New in 0.3.0 are Folio, Cathedral, Salon, Noir, Atlas and Sonnet. Compare chapter openings and scene breaks using your own text. Preview the result on an e-reader, a phone or a tablet, with large letters or on a dark page.
 
 <img src="images/themes.png" alt="The same first page of a chapter in five themes: Harbour, Ribbon, Undertow, Daylight and Workbench.">
 
@@ -90,7 +90,9 @@ Boekblok goes through the book as a reader and a shop would, says what they woul
 From your first manuscript to a file in the shop, in the order in which a book comes about.
 
 - **[Read it here](manual/README.md)**, page by page
-- Or as an ebook for your e-reader: `Boekblok-manual.epub`, under [Releases](../../releases). It is a book of Boekblok itself.
+- Download the EPUB manual in your language.
+
+[English](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual.epub) · [Nederlands](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-nl.epub) · [Deutsch](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-de.epub) · [Français](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-fr.epub) · [Español](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-es.epub)
 
 In a hurry? *[A book in an afternoon](manual/1-start/2-afternoon.md)* takes you from a manuscript to a finished file.
 
@@ -99,9 +101,9 @@ In a hurry? *[A book in an afternoon](manual/1-start/2-afternoon.md)* takes you 
 ## Good to know
 
 - **Free, and it stays free.** Here, on [boekblok.app](https://boekblok.app/) and, for the Mac, in Homebrew.
-- **Your book stays on your computer.** No account is needed. Boekblok checks GitHub for updates at launch and once a day after that. GitHub receives your IP address, the app version and the processor type. Turn off automatic checks in **Settings → Look for new versions**.
+- **Your book stays on your computer.** No account is needed. Boekblok checks GitHub for updates at launch and once a day after that. GitHub receives your IP address, the app version, the operating system name and the processor type. You can turn off **Check for updates automatically** in **Settings**.
 - **Ebooks only.** No files for print, no PDF. Books in Hebrew, Arabic or another script from right to left are not possible yet.
-- **English and Dutch.** The app speaks both.
+- **Five languages.** Use the app, help and example book in English, Dutch, German, French or Spanish. The language of your book is a separate choice.
 - **It writes nothing for you.** There is no text generator in it.
 
 ## Questions

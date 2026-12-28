@@ -6,7 +6,7 @@ An ebook is not a printed page. The person who reads it chooses the size of the 
 
 ## Themes
 
-A theme sets all of that at once. Boekblok has six:
+Choose from twelve themes to set the look of the whole book.
 
 - *Harbour*, for literary fiction: titles in small capitals, a drawn wave between scenes;
 - *Daylight*, for modern fiction: light letters at the left, and much white;
@@ -14,6 +14,12 @@ A theme sets all of that at once. Boekblok has six:
 - *Ribbon*, for romance: italic titles, a raised first letter, a small flower between scenes;
 - *Workbench*, for non-fiction: clear bold titles, space between paragraphs, good tables and code;
 - *Bare*, for every book: almost everything is left to the reader.
+- *Folio* — Roman numerals between two leaves, a deep drop cap and copper accents.
+- *Cathedral* — A rose window above the title, widely spaced capitals and a star between scenes.
+- *Salon* — Flowing italic titles, a flourish underneath and a two-line drop cap.
+- *Noir* — Heavy capitals on the right, a bold opening and two slashes between scenes.
+- *Atlas* — A fine scale above each title, sans serif text and a compass between scenes.
+- *Sonnet* — Unnumbered italic titles, a leafy sprig and space between paragraphs.
 
 Press **Change…** to see them side by side with words of your own book. After you choose another theme, **Undo** brings the old one back with all that you had changed in it.
 

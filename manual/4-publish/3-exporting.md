@@ -10,18 +10,18 @@
 3. Choose the folder.
 4. Press **Export**.
 
-Along with the ebooks come the cover as a file of its own, a report, and a sheet with what to fill in at the shops.
+You also get the cover as a separate file, a report and a sheet with the details the shops ask for.
 
 You see what happens: **Book made**, **Text compared**, **Checked with EPUBCheck**, **Files saved**.
 
-**Text compared** is the step that few programs have. Boekblok opens the file that it has just made and holds every word in it against your book. EPUBCheck is the public checker by which shops judge a file. A file with a fault never takes the place of an older one that was good.
+At the **Text compared** step, Boekblok reopens the file and compares its text with your book. EPUBCheck then checks the structure of the EPUB. A file that fails validation does not replace a previous successful export.
 
 ## What it says at the end
 
 | It says | It means |
 |---|---|
-| **Your ebook is ready** | All the text is in it, and EPUBCheck found no errors |
-| **The ebook was made but is not good yet** | The message says what is wrong and where. The file has not been saved |
+| **Your ebook is ready** | The text comparison passed and EPUBCheck found no errors |
+| **The ebook did not pass the checks and was not saved** | The message says what is wrong and where |
 | **The ebook was made, but EPUBCheck did not run** | The file is there. Do not send it to a shop yet, and try again |
 
 ![The sheet after an export. It says Your ebook is ready, with the names of the files.](ready.jpg "The files are made and checked")
@@ -40,9 +40,9 @@ Go through it once from front to back. Look at the first page of each chapter, a
 
 ## To the shops
 
-Boekblok sends nothing to anyone. You upload the files yourself, on the site of the shop.
+Boekblok does not upload your book. Submit the files yourself on the shop’s website.
 
-The **Shop sheet** makes that easier. It is a page for your browser with, for each shop, the fields that it asks for and what belongs in them. You copy them one by one. If something is still missing, it says so.
+The file **Details for the shops** makes that easier. Open it in your browser to see, for each shop, the fields that it asks for and what belongs in them. You copy them one by one. If something is still missing, it says so.
 
 Save the book at the shop as a draft first. Every shop has a preview of its own. Look at that before you publish.
 

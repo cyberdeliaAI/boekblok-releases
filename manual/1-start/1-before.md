@@ -6,7 +6,7 @@ Boekblok makes ebooks in the EPUB format. That is the format that Kobo, Apple Bo
 
 It suits books that consist mainly of running text: novels, stories, memoirs, essays, poetry, and non-fiction with images, tables and notes. A book in which every page is a drawing, such as a comic or a picture book for small children, needs another kind of program.
 
-Boekblok does not make printed books, and no PDF. Books in Hebrew, Arabic or another script that runs from right to left are not possible yet: their pages would run the wrong way. It has no text generator, and it does not write or rewrite anything for you.
+Boekblok does not make printed books or PDFs. Books in Hebrew, Arabic or another script that runs from right to left are not possible yet: their pages would run the wrong way. It has no text generator, and it does not write or rewrite anything for you.
 
 ## What you need
 

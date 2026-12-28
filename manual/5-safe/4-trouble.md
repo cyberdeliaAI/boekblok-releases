@@ -1,6 +1,6 @@
 # When something goes wrong
 
-First of all: your text is safe. It is in the folder of the book, in files that any program can read, and the snapshots have the versions of before.
+If you have unsaved changes, keep the window open. Copy the text into another file if necessary. You can find previously saved text in the book folder and earlier versions in your snapshots.
 
 | What you see | What to do |
 |---|---|
@@ -15,8 +15,8 @@ First of all: your text is safe. It is in the folder of the book, in files that 
 
 ## Unsaved text from an earlier session
 
-If the app or the computer stopped at a bad moment, a line at the top says so when you open the book. Press **Compare…** to see the text that was not saved beside the text that was, and choose which one to keep. Nothing changes until you do.
+If the app or the computer stopped at a bad moment, a line at the top says so when you open the book. Press **Compare…** to see the text that was not saved beside the text that was, and choose which one to keep. Nothing changes until you choose. If the section no longer exists, copy the text you want to keep before discarding the unsaved version.
 
 ## Reporting a problem
 
-**Report a problem…**, in the menu **Help**, makes a small text file. It says which version you have, on which system, and which remarks the open book has. There are no words, names or titles of yours in it. Read it before you send it, and add what you did, what you expected, and what happened.
+**Report a problem…**, in the menu **Help**, makes a small text file. It says which version you have, on which system, and which kinds of issues the open book has. There are no words, names or titles of yours in it. Read it before you send it, and add what you did, what you expected, and what happened.

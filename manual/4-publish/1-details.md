@@ -8,7 +8,7 @@ Choose **Cover** in the menu **Book**, and then **Choose image…**, or drop a p
 
 ![The screen for the cover, with the cover large, and small beside it as in the list of a shop and on a reader without colour.](cover.jpg "The cover as a buyer sees it")
 
-Beside the cover you see it **In the list of a shop**, the size at which most people see it for the first time, and **On a reader without colour**. Can you still read the title in both? If not, that is worth another look at the design of the cover.
+Beside the cover you see it **In the list of a shop**, the size at which most people see it for the first time, and **On an e-reader without colour**. Can you still read the title in both? If not, that is worth another look at the design of the cover.
 
 The **Description** is for readers who cannot see it. Say the title and the author, and what the picture shows.
 

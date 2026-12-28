@@ -4,7 +4,9 @@
 
 You do not have to read it from the front. With a manuscript ready, *[A book in an afternoon](1-start/2-afternoon.md)* takes you to a finished file. The pages after it say more about each step.
 
-As an ebook for your e-reader: `Boekblok-manual.epub`, under [Releases](../../../releases).
+Download the EPUB manual in your language.
+
+[English](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual.epub) · [Nederlands](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-nl.epub) · [Deutsch](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-de.epub) · [Français](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-fr.epub) · [Español](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-es.epub)
 
 - [About this manual](0-about.md)
 

@@ -1,6 +1,6 @@
 # Keyboard shortcuts
 
-The list in the app, **Keyboard shortcuts** in the menu **Help**, is always complete. These are the ones that you will use most.
+You will find the full list in the app, under **Keyboard shortcuts** in the menu **Help**. These are the ones that you will use most.
 
 | Command | Mac |
 |---|---|

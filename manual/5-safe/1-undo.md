@@ -4,7 +4,7 @@
 
 There is no command to save. What you type is stored after a moment, and at once when you go to another chapter or leave the app. Beside the title of the book stands **Saved**, or **Saving…** while it is busy.
 
-If the computer loses its power in the middle of a sentence, you miss at most the last second or two. When you open the book again, Boekblok offers what it still had.
+A power cut can leave your most recent changes unsaved. When you reopen the book, compare any text Boekblok offers to recover with the saved version.
 
 ## Undo
 
@@ -12,11 +12,11 @@ If the computer loses its power in the middle of a sentence, you miss at most th
 
 ## Snapshots
 
-A snapshot is the whole book as it was at a certain moment. Boekblok takes them by itself: before every large change, at each export, and now and then while you work. Older ones go in time.
+A snapshot is the whole book as it was at a certain moment. Boekblok takes them by itself: before every large change, at each export, and now and then while you work. Older snapshots are removed over time.
 
 You can also take one yourself, with **Keep a snapshot…**: ⌘S. Give it a name, such as *Before the last chapter was rewritten*. One with a name always stays.
 
-To go back, choose **Snapshots** in the menu **Book**. Click one to see what differs from the book now. Then bring back a single chapter with **Restore this chapter**, or everything with **Restore the book…**. Boekblok keeps the book as it is now first, so this too can be taken back.
+To go back, choose **Snapshots** in the menu **Book**. Click one to see what differs from the book now. Then bring back a single chapter with **Restore this chapter**, or everything with **Restore the book…**. Boekblok first takes a snapshot of the book as it is now, so you can go back to it.
 
 ## A copy on another disk
 

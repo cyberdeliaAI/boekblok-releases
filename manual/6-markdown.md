@@ -49,7 +49,7 @@ A table:
 | Tuesday | 7.01 |
 ```
 
-Verse, in which each line ends with a backslash except the last of a stanza:
+A poem. Each line ends with a backslash, except the last of a stanza:
 
 ```
 <div class="verse">
@@ -83,7 +83,7 @@ A conversation:
 </div>
 ```
 
-A callout. The word may also be *tip*, *important*, *warning* or *caution*:
+A callout. You can replace `NOTE` with `TIP`, `IMPORTANT`, `WARNING` or `CAUTION`.
 
 ```
 > [!NOTE]

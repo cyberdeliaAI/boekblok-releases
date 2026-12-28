@@ -9,16 +9,16 @@ Drag the file of your manuscript onto the window of Boekblok. Or choose **New bo
 Boekblok reads the file and shows what it found: the title, the author, the language and the list of chapters. Look at three things.
 
 1. *Are the chapters right?* If a part or a scene stands in the list as a chapter, change **Heading levels**.
-2. *Is the language right?* It decides how words are broken off and how a voice pronounces them.
+2. *Is the language right?* It decides how words are hyphenated and how a voice pronounces them.
 3. *What does the report say?* Everything that Word had and an ebook does not is in it, such as page numbers and comments.
 
 ![The screen for a new book. At the left the title, the authors and the language; in the middle what was found, with the list of chapters; at the right a page.](new-book.jpg "What Boekblok found in a Word file")
 
-Then press **Make book**. Your own file has not changed, and never will by anything that Boekblok does.
+Then press **Make book**. Your own file has not changed.
 
 ## 2. Look through the text
 
-You are in the room **Write** now. Click a chapter at the left, and its text is in the middle. You can change it right there. You need not save: beside the title of the book stands **Saved** a moment after you stop typing.
+You are in the room **Write** now. Click a chapter at the left, and its text is in the middle. You can change it right there. You don’t need to save. A moment after you stop typing, **Saved** appears beside the title of the book.
 
 Go through the chapters once. Look at their titles first, because the table of contents is made from them.
 
@@ -34,18 +34,18 @@ Then choose **Details**. The title, the author and the language are there alread
 
 ## 5. See what is in the way
 
-Go to **Publish**, ⌘3. Every remark in the list has a kind:
+Go to **Publish**, ⌘3. Every issue in the list is one of three kinds:
 
 - a **Blocker** has to be solved before Boekblok makes a file;
 - a **Warning** is probably wrong, or a shop may refuse it;
 - **Advice** may be of use.
 
-Press **Show** beside a remark to go to the place. Many have a button that solves them on the spot.
+Press **Show** beside an issue to go to the place. Many have a button that solves them on the spot.
 
 ## 6. Make the files
 
 Choose **Export…**: ⌘E. Tick **Ebook for every shop**, and also **Ebook for Amazon** if you want to publish there. Choose a folder and press **Export**.
 
-Boekblok makes the ebook, reads it back, compares every word with your book, and has EPUBCheck look at it. When it says **Your ebook is ready**, it is.
+Boekblok makes the ebook, reads it back, compares every word with your book, and has EPUBCheck look at it. **Your ebook is ready** means the export passed the text check and EPUBCheck found no errors.
 
 Open the file on your own phone, tablet or e-reader before you send it anywhere. No preview replaces that.

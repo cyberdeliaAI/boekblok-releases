@@ -28,6 +28,6 @@ If the book is on a drive and you pull it out, Boekblok says that the folder is 
 
 ## What leaves your computer
 
-Nothing of your book. There is no account, and no one counts what you do. Links in your text are shown and not opened.
+Boekblok does not send your book or track your activity. You do not need an account. Links in the text are displayed without opening automatically.
 
-There is one exception, which holds nothing about you: once a day Boekblok asks whether there is a newer version. It then tells which version it is and for which kind of computer. You can switch that off in **Settings…**, under **Look for new versions**.
+When Boekblok checks for updates, GitHub receives your IP address, the app version, the operating system and your Mac’s processor type. To turn off automatic checks, open **Settings…** and turn off **Check for updates automatically**.

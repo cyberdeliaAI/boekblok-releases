@@ -29,10 +29,10 @@ Je ziet de uitslag bij elk bestand: **EPUBCheck: geen fouten**, **Tekst compleet
 <br>
 
 - Meer dan 3.500 automatische tests.
-- Onze proefboeken gaan door EPUBCheck in alle acht edities en alle zes thema’s. Die vindt niets.
-- 2.578 pagina’s van 76 e-books zijn met axe-core getest op toegankelijkheid. Die vindt niets. Zo’n programma ziet maar een deel van de problemen, en daarom is er de beoordeling.
+- We controleren proefboeken in alle twaalf boekthema’s met EPUBCheck.
+- Met axe-core testen we de toegankelijkheid van geëxporteerde pagina’s. De handmatige beoordeling vult aan wat die controle niet kan zien.
 - De app is gestopt, en de schijf was vol, bij elke stap van het bewaren van een boek. Er ging geen bewaarde tekst verloren.
-- De [handleiding](manual/README.md) is zelf een boek van Boekblok: 0 fouten en 0 waarschuwingen.
+- We maken alle vijf edities van de [handleiding](manual/README.md) met Boekblok en controleren ze elk met EPUBCheck.
 
 Wat een programma niet kan beloven: een winkel beslist altijd zelf, en alleen jij ziet of een pagina is zoals je hem wilt. Blader je boek dus een keer door voor je het uploadt.
 
@@ -59,7 +59,7 @@ brew install --cask cyberdeliaAI/apps/boekblok
 
 Vraagt Homebrew of je de cask vertrouwt? [Bekijk de cask](https://github.com/cyberdeliaAI/homebrew-apps/blob/main/Casks/boekblok.rb) eerst. Met `brew trust --cask cyberdeliaAI/apps/boekblok` geef je alleen Boekblok toestemming. Herhaal daarna de installatie.
 
-**Van 0.1.0 naar 0.2.0** · Installeer deze versie één keer zelf. Gebruik je Homebrew, voer dan `brew upgrade --cask cyberdeliaAI/apps/boekblok` uit. Vanaf 0.2.0 vind je **Zoeken naar updates…** in het menu **Boekblok**. Je kiest zelf wanneer je installeert.
+**Bijwerken naar 0.3.0** · Kies in 0.2.0 **Boekblok → Zoeken naar updates…**. Gebruik je 0.1.0, installeer de nieuwe versie dan handmatig. Werk een Homebrew-installatie bij met `brew upgrade --cask cyberdeliaAI/apps/boekblok`.
 
 ## Drie kamers, één boek
 
@@ -71,7 +71,7 @@ Links je tekst, rechts de pagina van het e-book. Noten, tabellen, brieven, gedic
 
 ### Vormgeven
 
-Zes thema’s met eigen hoofdstukopeningen, ornamenten en typografie. Kies er een en verander wat je wilt. Het voorbeeld laat je eigen tekst zien, op een e-reader, een telefoon of een tablet, ook met grote letters en op een donkere pagina.
+Kies uit twaalf boekthema’s. Nieuw in 0.3.0 zijn Folio, Kathedraal, Salon, Noir, Atlas en Sonnet. Vergelijk hoofdstukopeningen en scènewisselingen met je eigen tekst. Bekijk het resultaat op een e-reader, een telefoon of een tablet, ook met grote letters of op een donkere pagina.
 
 <img src="images/themes.png" alt="Dezelfde eerste pagina van een hoofdstuk in vijf thema’s: Harbour, Ribbon, Undertow, Daylight en Workbench.">
 
@@ -87,19 +87,21 @@ Boekblok gaat door het boek zoals een lezer en een winkel dat zouden doen, zegt 
 
 <a href="manual/README.md"><img src="images/manual.jpg" width="190" align="right" alt="Het omslag van de handleiding van Boekblok."></a>
 
-Van je eerste manuscript tot een bestand in de winkel, in de volgorde waarin een boek ontstaat. De handleiding is in het Engels; de hulp in de app is er ook in het Nederlands.
+Van je eerste manuscript tot een e-book dat je kunt uitgeven.
 
-- **[Lees hem hier](manual/README.md)**, pagina voor pagina
-- Of als e-book voor je e-reader: `Boekblok-manual.epub`, onder [Releases](../../releases). Het is zelf een boek van Boekblok.
+- [Lees de Engelse handleiding online](manual/README.md).
+- Download de EPUB-handleiding in je eigen taal.
+
+[English](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual.epub) · [Nederlands](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-nl.epub) · [Deutsch](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-de.epub) · [Français](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-fr.epub) · [Español](https://github.com/cyberdeliaAI/boekblok-releases/releases/download/v0.3.0/Boekblok-manual-es.epub)
 
 <br clear="right">
 
 ## Goed om te weten
 
 - **Gratis, en dat blijft zo.** Hier, op [boekblok.app](https://boekblok.app/nl/) en, voor de Mac, in Homebrew.
-- **Je boek blijft op je computer.** Je hebt geen account nodig. Bij het openen en daarna dagelijks controleert Boekblok op updates via GitHub. GitHub ziet je IP-adres, de appversie en het type processor. Je kunt de controle uitzetten via **Instellingen → Zoeken naar nieuwe versies**.
+- **Je boek blijft op je computer.** Je hebt geen account nodig. Bij het openen en daarna dagelijks controleert Boekblok op updates via GitHub. GitHub ziet je IP-adres, de appversie, de naam van het besturingssysteem en het type processor. Je kunt **Automatisch naar updates zoeken** uitzetten in **Instellingen**.
 - **Alleen e-books.** Geen bestanden voor drukwerk, geen PDF. Boeken in het Hebreeuws, Arabisch of een ander schrift van rechts naar links kunnen nog niet.
-- **Engels en Nederlands.** De app spreekt beide.
+- **Vijf talen.** De app, hulp en voorbeeldboeken zijn er in het Engels, Nederlands, Duits, Frans en Spaans. De taal van je boek kies je apart.
 - **Het schrijft niets voor je.** Er zit geen tekstgenerator in.
 
 ## Vragen

@@ -23,4 +23,4 @@ You do not have to do the review. The ebook then simply does not claim anything.
 
 ## The law
 
-Since 28 June 2025 the European Accessibility Act has had rules for ebooks that are sold to consumers in the European Union. There are exceptions, such as for very small businesses that provide a service. What holds for you depends on your country and your situation. The help of the app says a little more, and the authority of your country knows the rest.
+Since 28 June 2025 the European Accessibility Act has set rules for ebooks that are sold to consumers in the European Union. There are exceptions, such as for very small businesses that provide a service. What applies to you depends on your country and your situation. See the help for more. For questions about your own situation, contact the authority in your country.

@@ -8,9 +8,9 @@ At the top stands how far you are, with the three things that every book needs: 
 
 ## Three kinds
 
-**Blocker.** Something is broken or missing, such as an image whose file is gone. Boekblok makes no ebook until it is solved.
+**Blocker.** Something is broken or missing, such as an image whose file is gone. Resolve the problem before exporting. In some cases, you can explicitly accept the result instead.
 
-**Warning.** Probably wrong, or a shop may refuse it. Two chapters with the same title, for instance, or a link to a page that is not in the book.
+**Warning.** Probably wrong, or a shop may refuse it. For example, two chapters have identical text of at least 25 words, or a link points to a missing page.
 
 **Advice.** It could be better. It stops nothing.
 
@@ -18,10 +18,10 @@ At the top stands how far you are, with the three things that every book needs: 
 
 **Show** goes to the place. If Boekblok can do the work, there is a button for it: correcting apostrophes, removing typed numbers, describing the images one after the other.
 
-A question mark stands behind each remark. It opens the help at the page about that one: what it means, why it matters and what you can do.
+A question mark stands beside each issue. It opens the help at the page about that one: what it means, why it matters and what you can do.
 
-When the list is long, **Show** above it lets you choose what you see: only the text, only the images, or only the chapter where you are. That helps when a long manuscript has many remarks on the first day.
+When the list is long, **Show** above it lets you choose what you see: only the text, only the images, or only the chapter where you are. That helps when a long manuscript has many issues on the first day.
 
 ## When you know better
 
-Not everything that looks wrong is wrong. A chapter may consist of one sentence, on purpose. Choose **Accept…** and write why, in your own words. The remark then stops nothing, and the reason stands in the report of the export. When the text in that place changes, the remark comes back, so that you look at it once more.
+Not everything that looks wrong is wrong. You may have included the same text twice on purpose. Choose **Accept…** and write why, in your own words. Your reason appears in the export report. If you change that passage, Boekblok checks it again.
