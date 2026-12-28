@@ -11,7 +11,7 @@ Boekblok does not make printed books, and no PDF. Books in Hebrew, Arabic or ano
 ## What you need
 
 - A Mac with macOS 14 or later.
-- A manuscript, as a Word file (.docx), a Markdown file or a plain text. You can also start with an empty book and write in Boekblok.
+- A manuscript, as a Word file (.docx), a Markdown file or a plain text, or an ebook that you made before (.epub). You can also start with an empty book and write in Boekblok.
 - An image for the cover, if you want to sell the book. JPEG or PNG, with at least 1,400 pixels on its short side.
 
 You do not need an account, and no internet connection either. The checker that shops use, EPUBCheck, comes with the app.

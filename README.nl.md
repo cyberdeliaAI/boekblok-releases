@@ -7,9 +7,9 @@
 <a href="README.md">English</a>
 </p>
 
-Sleep een Word- of Markdown-bestand naar het venster. Boekblok vindt de hoofdstukken, maakt er een mooi boek van, controleert het en geeft je de EPUB-bestanden die je naar een winkel uploadt.
+Maak een e-book van een Word-bestand, Markdown of platte tekst. Je kunt ook een bestaande EPUB, Kobo EPUB of HTML-publicatie importeren, bewerken en opnieuw uitgeven.
 
-Je eigen woorden blijven staan. Boekblok verandert er geen een zonder het je eerst te laten zien, en wat niet uit Word meekon, staat in een lijst.
+De [boekinspecteur](manual/2-text/6-ebook.md) laat vóór de import zien welke hoofdstukken Boekblok herkent. Beoordeel de voorgestelde scènewisselingen, bekijk de tekst naast het leesvoorbeeld of bewaar een Markdown-kopie met afbeeldingen. Bewaar ook het origineel. Controleer bij ingewikkelde boeken vooral noten, hoofdstukken en opmaak.
 
 ## Vier keer gecontroleerd
 
@@ -57,6 +57,8 @@ Met [Homebrew](https://brew.sh/) op een Mac:
 brew install --cask cyberdeliaAI/apps/boekblok
 ```
 
+**Van 0.1.0 naar 0.2.0** · Installeer deze versie één keer zelf. Gebruik je Homebrew, voer dan `brew upgrade --cask cyberdeliaAI/apps/boekblok` uit. Vanaf 0.2.0 vind je **Zoeken naar updates…** in het menu **Boekblok**. Je kiest zelf wanneer je installeert.
+
 ## Drie kamers, één boek
 
 ### Schrijven
@@ -93,7 +95,7 @@ Van je eerste manuscript tot een bestand in de winkel, in de volgorde waarin een
 ## Goed om te weten
 
 - **Gratis, en dat blijft zo.** Hier, op [boekblok.app](https://boekblok.app/nl/) en, voor de Mac, in Homebrew.
-- **Je boek blijft op je computer.** Geen account, en er wordt niets over jou of je boek verstuurd.
+- **Je boek blijft op je computer.** Je hebt geen account nodig. Bij het openen en daarna dagelijks controleert Boekblok op updates via GitHub. GitHub ziet je IP-adres, de appversie en het type processor. Je kunt de controle uitzetten via **Instellingen → Zoeken naar nieuwe versies**.
 - **Alleen e-books.** Geen bestanden voor drukwerk, geen PDF. Boeken in het Hebreeuws, Arabisch of een ander schrift van rechts naar links kunnen nog niet.
 - **Engels en Nederlands.** De app spreekt beide.
 - **Het schrijft niets voor je.** Er zit geen tekstgenerator in.

@@ -7,9 +7,9 @@
 <a href="README.nl.md">Nederlands</a>
 </p>
 
-Drop a Word or Markdown file on the window. Boekblok finds the chapters, puts them in a good-looking book, checks it, and gives you the EPUB files that you upload to a shop.
+Turn a Word document, Markdown or plain text into an ebook. You can also import an existing EPUB, Kobo EPUB or HTML publication, edit it and publish a new edition.
 
-Your words stay yours. Boekblok changes none of them without showing you first, and what it could not bring over from Word, it names.
+The [book inspector](manual/2-text/6-ebook.md) shows the suggested chapters before import. Review individual scene breaks, compare the text with the reading preview or save a Markdown copy with images. Keep the original and check the notes, chapters and formatting in complex books.
 
 ## Checked, four times over
 
@@ -57,6 +57,8 @@ With [Homebrew](https://brew.sh/) on a Mac:
 brew install --cask cyberdeliaAI/apps/boekblok
 ```
 
+**Moving from 0.1.0 to 0.2.0** · Install this release manually once. With Homebrew, run `brew upgrade --cask cyberdeliaAI/apps/boekblok`. From 0.2.0, use **Check for updates…** in the **Boekblok** menu. You choose when to install.
+
 ## Three rooms, one book
 
 ### Write
@@ -95,7 +97,7 @@ In a hurry? *[A book in an afternoon](manual/1-start/2-afternoon.md)* takes you 
 ## Good to know
 
 - **Free, and it stays free.** Here, on [boekblok.app](https://boekblok.app/) and, for the Mac, in Homebrew.
-- **Your book stays on your computer.** No account, and nothing about you or your book is sent.
+- **Your book stays on your computer.** No account is needed. Boekblok checks GitHub for updates at launch and once a day after that. GitHub receives your IP address, the app version and the processor type. Turn off automatic checks in **Settings → Look for new versions**.
 - **Ebooks only.** No files for print, no PDF. Books in Hebrew, Arabic or another script from right to left are not possible yet.
 - **English and Dutch.** The app speaks both.
 - **It writes nothing for you.** There is no text generator in it.

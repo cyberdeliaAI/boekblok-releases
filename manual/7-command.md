@@ -14,7 +14,7 @@ boekblok build "The Harbour" --profile universal --profile kindle --out ebooks
 
 | Command | What it does |
 |---|---|
-| `new` | Makes a book from a Word file, a Markdown file, a folder or a ZIP archive |
+| `new` | Makes a book from a Word file, an EPUB, a Markdown file, a folder or a ZIP archive |
 | `check` | Lists what is wrong, and with `--epub` also checks a finished file |
 | `build` | Makes the ebooks, reads them back and checks them |
 | `accept` | Accepts a remark, with a reason |

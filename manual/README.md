@@ -20,6 +20,7 @@ As an ebook for your e-reader: `Boekblok-manual.epub`, under [Releases](../../..
 - [Writing](2-text/3-writing.md)
 - [Arranging the book](2-text/4-arranging.md)
 - [When the text comes back](2-text/5-new-version.md)
+- [Starting from an ebook](2-text/6-ebook.md)
 
 ## The look
 

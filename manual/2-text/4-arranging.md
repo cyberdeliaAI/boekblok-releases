@@ -2,6 +2,8 @@
 
 The list at the left is the book in its order. What you do there happens in the ebook too, and in its table of contents.
 
+Each chapter has a menu: click on it with the right button of the mouse, or choose it and open the menu with the three dots below the list.
+
 ## Moving
 
 Drag a chapter to another place. You can drop it into a part, or take it out of one. With the keyboard, open the menu of the chapter and choose **Move up** or **Move down**.
@@ -22,7 +24,11 @@ A book has more than chapters. Under **Add…** you find, among others:
 
 Boekblok fills in the title page and the copyright page from the details of the book. If you want to write one of them yourself, choose **Make editable** in its menu. From then on it is a text like any other, and no longer follows the details.
 
-If something came in as a chapter that is really a foreword or a dedication, choose **Change to** in its menu. That gives it the right form, takes away its number, and tells reading apps what it is.
+If something came in as a chapter that is really a foreword or a dedication, choose **Change to** in its menu, and then **Before the text** or **After the text**. That puts it in its place, gives it the right form, takes away its number, and tells reading apps what it is.
+
+A chapter that stays a chapter but should not count, such as a warning before the first one, gets **Without a number** in its menu. The chapters after it count on as if it were not there. **With a number** gives it back.
+
+A page does not have to show its title. For a page with only a map or a drawn title, choose **Without the title on the page** in its menu. The title stays in your text and in the table of contents, and the editor shows it dimmed. **With the title on the page** puts it back.
 
 ## A page for all your books
 
